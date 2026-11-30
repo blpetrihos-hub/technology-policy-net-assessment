@@ -73,11 +73,28 @@
 \floatplacement{figure}{H}
 \captionsetup{labelformat=empty, font={small,sf}, labelfont=bf, justification=raggedright,
   singlelinecheck=false, skip=6pt}
-\AtBeginEnvironment{longtable}{\sffamily\footnotesize\renewcommand{\arraystretch}{1.25}}
+\newcommand{\tablefont}{\sffamily\footnotesize\renewcommand{\arraystretch}{1.25}}
+\AtBeginEnvironment{longtable}{\tablefont}
+% Tables float (see filters.lua). Let a float take most of a page before LaTeX gives it a page of its own.
+\usepackage{longtable,booktabs,array,calc}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.6}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.85}
+\setlength{\textfloatsep}{1.4em plus 0.3em minus 0.2em}
+\setlength{\intextsep}{1.2em plus 0.3em minus 0.2em}
+\captionsetup[table]{position=top}
 \setlength{\LTpre}{1.0em}
 \setlength{\LTpost}{1.0em}
 \setlength{\LTleft}{0pt}
 \setlength{\LTright}{0pt}
+
+% Reference list: set smaller than the text, since it is consulted and not read through
+\AtBeginEnvironment{CSLReferences}{\fontsize{9}{11.8}\selectfont\sloppy}
+\AtBeginDocument{%
+  \renewenvironment{CSLReferences}[2]{\begin{list}{}{%
+    \setlength{\leftmargin}{1.5em}\setlength{\itemindent}{-1.5em}%
+    \setlength{\parsep}{0pt}\setlength{\topsep}{0pt}\setlength{\itemsep}{0.42\baselineskip}}}{\end{list}}}
 
 % Lists and notes
 \setlist{itemsep=0.25em, topsep=0.3em, leftmargin=1.6em}

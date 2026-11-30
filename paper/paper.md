@@ -338,7 +338,7 @@ Five indicators would show whether the balance is moving. Table 5 gives the late
 | Freight on the Lobito railway | About 265,000 tons in 2025 against a target of 4.6 million | Growth toward the target once work starts on the Congolese section |
 | Share of strategic-sector greenfield projects going to least developed and lower-middle-income countries | Barely 10 percent | A rising share, and US firms and finance within it |
 | US share of FDI into Latin America and the Caribbean | 35 percent in 2025, with US investment down 11 percent | A stable or rising share; a recovery in announced projects |
-| Share of Chinese official finance going to low-income and lower-middle-income countries | 24 percent in 2023, down from 88 percent in 2000 | A further fall widens the opening. It is a US gain only if the United States fills it |
+| Share of Chinese official finance going to low-income and lower-middle-income countries | 24 percent in 2023, down from 88 percent in 2000 | A further fall widens the opening, if the United States fills it |
 
 Table: Table 5. Indicators to watch. Sources: research for this paper; Payne Institute; UNCTAD; ECLAC; AidData.
 

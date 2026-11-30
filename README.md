@@ -25,7 +25,7 @@ The paper is written once, in `paper/paper.md`. The PDF and the website are both
 
 ## Sources
 
-Every reference was confirmed with the DOI registry or on the source's own page; none is cited from memory. Sources are sorted into three tiers: peer-reviewed research, official data and legal texts, and research institutes and news. The [source log](sources/source_log.md) lists each source, its tier, how far it was checked and where the paper relies on it. It also lists what could not be confirmed.
+Every reference was confirmed with the DOI registry or on the source's own page; none is cited from memory. Sources are sorted into three tiers: peer-reviewed research, official data and legal texts, and research institutes and news. The [source log](sources/source_log.md) lists each source, its tier, how far it was checked and where the paper relies on it. It also lists what could not be confirmed. The build stops if a section reference, a citation or a figure or table number in the paper does not match, and the source log ends with a note on what each of the three review passes changed.
 
 ## Building it
 

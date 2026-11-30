@@ -142,7 +142,7 @@ These were read while preparing the paper and are not cited in it.
 
 # Revision notes
 
-﻿The draft went through three review passes after it was first published. Each note says what changed.
+The draft went through three review passes after it was first published. Each note says what changed.
 
 **Pass 1: evidence (November 30, 2026).** Every number, date and quotation was compared again with the document it is cited to, and every description of a journal article with its abstract.
 
@@ -161,3 +161,10 @@ These were read while preparing the paper and are not cited in it.
 - *Summary and body agree.* Every figure in the executive summary now appears in the body with its source. China's refining shares were stated only in a chart and are now in the text.
 - *Plainer prose.* Abbreviations are spelled out where the body first uses them. Seven sentences of more than 40 words were split. One sentence credited "the research" with a point the cited studies do not make and was rewritten as the paper's own. One key judgment was reworded to match the more measured wording of the section it summarizes.
 - *Scope.* The limitations section now says that Southeast Asia and India, with four of the eight partnerships, are outside the paper's scope.
+
+**Pass 3: presentation (November 30, 2026).** Every page of the PDF was looked at, and the website was checked at desktop, tablet and phone widths in its light and dark themes.
+
+- *Tables in the PDF.* Two tables broke across pages. Tables now stay in one piece: if one does not fit where it is mentioned, the text carries on and the table opens the next page. Rows have slightly more space between them.
+- *Tables on a phone.* Tables used to scroll sideways on a narrow screen, which hid the right-hand columns and cut off the captions. Each row now becomes a small card with every value labeled by its column heading, on this page as well as in the paper.
+- *Length.* The reference list is set smaller and closer than the text. With the two new tables the PDF is 34 pages, one fewer than the first draft.
+- *Small things.* Tables on the website have their own addresses, such as `#table-4`, so that a link can point to one. One table cell was shortened to avoid a stranded last word.

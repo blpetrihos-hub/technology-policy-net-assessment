@@ -238,6 +238,22 @@ a.footnote-back { text-decoration: none; font-family: var(--sans); margin-left: 
   section.footnotes ol { columns: 1; }
   .hero-actions .btn { flex: 1 1 100%; justify-content: center; }
   .footer-inner { padding: 28px 18px 40px; }
+
+  /* Tables: on a phone each row becomes a small card, so nothing scrolls sideways.
+     The first cell is the card's heading. Every other cell carries its column
+     heading as a label, which the build writes into data-label. */
+  .table-wrap { overflow: visible; margin-left: -4px; margin-right: -4px; }
+  .table-wrap table, .page-sources table { display: block; min-width: 0; font-size: 0.9rem; }
+  .table-wrap colgroup { display: none; }
+  .table-wrap caption { display: block; padding: 14px 16px 12px; }
+  .table-wrap thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .table-wrap tbody, .table-wrap tr, .table-wrap td { display: block; }
+  .table-wrap tr { padding: 13px 16px 14px; border-top: 1px solid var(--rule); }
+  .table-wrap td { padding: 0; border: 0; overflow-wrap: anywhere; }
+  .table-wrap td + td { margin-top: 9px; }
+  .table-wrap td:first-child { font-size: 0.97rem; line-height: 1.35; }
+  .table-wrap td[data-label]:not(:first-child)::before { content: attr(data-label); display: block; font-size: 0.68rem; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); margin-bottom: 1px; }
+  .table-wrap tbody tr:hover td { background: none; }
 }
 @media (max-width: 420px) {
   .brand-text { display: none; }

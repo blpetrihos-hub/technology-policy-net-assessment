@@ -1,7 +1,8 @@
 -- Pandoc filter shared by the PDF and website builds.
 --   PDF:     builds the title block from the metadata; draws the key-judgments
 --            box; sets run-in leads and the "Who acts / Tradeoff" labels;
---            keeps each policy option from starting at the foot of a page.
+--            keeps each policy option from starting at the foot of a page;
+--            sets each table as a float so that it is never split across pages.
 --   Website: swaps PNG charts for their SVG versions and wraps tables so they
 --            can scroll sideways on a phone.
 
@@ -141,9 +142,58 @@ function Image(img)
   return nil
 end
 
+-- PDF tables. Pandoc sets every table as a longtable, which may break across
+-- pages and cannot float. Every table in this paper fits on one page, so each
+-- is rebuilt as a floating table: it stays in one piece, and if it does not fit
+-- where it is mentioned the text carries on and the table opens the next page.
+local function floating_table(tbl)
+  local tex = pandoc.write(pandoc.Pandoc({ tbl }), "latex")
+  local colspec = tex:match("\\begin{longtable}%[%]{(.-)}\n\\caption")
+  local caption = tex:match("\\caption{(.-)}\\tabularnewline\n")
+  local head = tex:match("\\tabularnewline\n(.-)\\endfirsthead")
+  local body = tex:match("\\endlastfoot\n(.-)\\end{longtable}")
+  if not (colspec and caption and head and body) then
+    return nil -- unexpected shape: leave pandoc's longtable as it is
+  end
+  body = body:gsub("\\\\\n", "\\\\[0.28em]\n") -- a little air between rows
+  return latex(table.concat({
+    "\\begin{table}[!htbp]",
+    "\\caption{" .. caption .. "}",
+    "\\tablefont",
+    "\\begin{tabular}{" .. colspec .. "}",
+    head .. body .. "\\bottomrule\\noalign{}",
+    "\\end{tabular}",
+    "\\end{table}",
+  }, "\n"))
+end
+
+local table_count = 0
+
 function Table(tbl)
   if is_html then
-    return pandoc.Div({ tbl }, pandoc.Attr("", { "table-wrap" }, { tabindex = "0", role = "region", ["aria-label"] = "Table" }))
+    table_count = table_count + 1
+    local label = "Table " .. table_count
+    -- Label each cell with its column heading, so that on a phone the style
+    -- sheet can stack a row's cells and still say what each one is.
+    local heads = {}
+    if tbl.head.rows[1] then
+      for i, cell in ipairs(tbl.head.rows[1].cells) do
+        heads[i] = pandoc.utils.stringify(cell.contents)
+      end
+    end
+    for _, body in ipairs(tbl.bodies) do
+      for _, row in ipairs(body.body) do
+        for i, cell in ipairs(row.cells) do
+          if heads[i] then
+            cell.attr.attributes["data-label"] = heads[i]
+          end
+        end
+      end
+    end
+    return pandoc.Div({ tbl }, pandoc.Attr("table-" .. table_count, { "table-wrap" }, { tabindex = "0", role = "region", ["aria-label"] = label }))
+  end
+  if is_latex then
+    return floating_table(tbl)
   end
   return nil
 end
