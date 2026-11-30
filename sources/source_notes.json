@@ -1,66 +1,191 @@
 {
   "_comment": "Per-source notes for the source log. 'checked' is one of: full, sections, page, abstract, record. Tier defaults to 1 for journal articles and books and 2 for everything else. Sources without an entry default to 'abstract' (tier 1) or 'page' (tiers 2 and 3).",
   "sources": {
-    "bracken2006": {"checked": "full"},
-    "paus2008": {"checked": "full"},
-    "aberg2025": {"checked": "full"},
-    "heeks2024": {"checked": "full"},
-    "freund2024": {"checked": "full", "note": "The working-paper version was read; the published article's record was confirmed with the DOI registry"},
-    "rodriguezclare2001": {"checked": "abstract", "note": "The journal record gives the article's opening section in place of an abstract"},
-    "dreher2022": {"checked": "abstract", "note": "Publisher's description of the book"},
-    "borensztein1998": {"checked": "record"},
-    "alfaro2004": {"checked": "record"},
-    "aiyar2024": {"checked": "record"},
-    "luo2023": {"checked": "record"},
-    "gereffi2019": {"checked": "record"},
-    "ding2024book": {"checked": "record"},
-
-    "crs-chips-faq": {"checked": "sections"},
-    "crs-fabs-2026": {"checked": "sections"},
-    "crs-wh-2026": {"checked": "sections"},
-    "crs-h200-2026": {"checked": "full"},
-    "crs-dfc-2026": {"checked": "full"},
-    "crs-agoa-2026": {"checked": "full"},
-    "crs-agoa-report-2026": {"checked": "sections"},
-    "crs-mexico-2026": {"checked": "sections"},
-    "gao-2026": {"checked": "sections"},
-    "unctad-2026": {"checked": "sections", "note": "Overview and regional trends chapters"},
-    "eclac-2026": {"checked": "sections", "note": "Executive summary"},
-    "iea-2026": {"checked": "sections", "note": "Executive summary and the rare earths section"},
-    "nsb-2026": {"checked": "sections"},
-    "oecd-cr-2026": {"checked": "sections"},
-    "oecd-mx-2026": {"checked": "sections"},
-    "bis-remote-2026": {"checked": "sections"},
-    "bis-affiliates-2026": {"checked": "record", "note": "Federal Register citation confirmed; the notice is to be re-read in the evidence pass"},
-    "treasury-coins-2026": {"checked": "sections"},
-    "state-africa-2026": {"checked": "full"},
-    "wh-kenya-2024": {"checked": "full"},
-    "focac-2024": {"checked": "sections"},
-
-    "aiddata-2025": {"tier": 3, "checked": "sections", "note": "Research lab at William & Mary; the report is not peer-reviewed"},
-    "piie-2025": {"tier": 3, "checked": "sections"},
-    "csis-2025": {"tier": 3, "checked": "full"},
-    "payne-2026": {"tier": 3, "checked": "full"},
-    "reuters-celac-2025": {"tier": 3, "checked": "record", "note": "The article sits behind a login; its headline, authors and date were confirmed, and the figure is to be re-checked in the evidence pass"},
-    "fp-itsi-2024": {"tier": 3, "checked": "record", "note": "The article sits behind a paywall; its headline, author and date were confirmed, and the figure is to be re-checked in the evidence pass"},
-    "stl-2026": {"tier": 3, "checked": "page", "note": "A company's own announcement on LinkedIn; no independent confirmation was found"},
-    "ggpc-gf3-release": {"tier": 3, "checked": "page", "note": "The Center's own page, used to describe what the Center asks of its authors"},
-    "ggpc-statecraft": {"tier": 3, "checked": "page", "note": "The Center's own page, used to describe what the Center asks of its authors"},
-    "ggpc-policymakers": {"tier": 3, "checked": "page", "note": "The Center's own page, used to describe what the Center asks of its authors"}
+    "bracken2006": {
+      "checked": "full"
+    },
+    "paus2008": {
+      "checked": "full"
+    },
+    "aberg2025": {
+      "checked": "full"
+    },
+    "heeks2024": {
+      "checked": "full"
+    },
+    "freund2024": {
+      "checked": "full",
+      "note": "The working-paper version was read; the published article's record was confirmed with the DOI registry"
+    },
+    "rodriguezclare2001": {
+      "checked": "abstract",
+      "note": "The journal record gives the article's opening section in place of an abstract"
+    },
+    "dreher2022": {
+      "checked": "abstract",
+      "note": "Publisher's description of the book"
+    },
+    "ding2024book": {
+      "checked": "abstract",
+      "note": "Publisher's description of the book"
+    },
+    "crs-chips-faq": {
+      "checked": "sections"
+    },
+    "crs-fabs-2026": {
+      "checked": "sections"
+    },
+    "crs-wh-2026": {
+      "checked": "sections"
+    },
+    "crs-h200-2026": {
+      "checked": "full"
+    },
+    "crs-dfc-2026": {
+      "checked": "full"
+    },
+    "crs-agoa-2026": {
+      "checked": "full"
+    },
+    "crs-agoa-report-2026": {
+      "checked": "sections"
+    },
+    "crs-mexico-2026": {
+      "checked": "sections"
+    },
+    "gao-2026": {
+      "checked": "sections"
+    },
+    "unctad-2026": {
+      "checked": "sections",
+      "note": "Overview and regional trends chapters"
+    },
+    "eclac-2026": {
+      "checked": "sections",
+      "note": "Executive summary"
+    },
+    "iea-2026": {
+      "checked": "sections",
+      "note": "Executive summary and the rare earths section"
+    },
+    "nsb-2026": {
+      "checked": "sections"
+    },
+    "oecd-cr-2026": {
+      "checked": "sections"
+    },
+    "oecd-mx-2026": {
+      "checked": "sections"
+    },
+    "bis-remote-2026": {
+      "checked": "sections"
+    },
+    "bis-affiliates-2026": {
+      "checked": "full"
+    },
+    "treasury-coins-2026": {
+      "checked": "sections"
+    },
+    "state-africa-2026": {
+      "checked": "full"
+    },
+    "wh-kenya-2024": {
+      "checked": "full"
+    },
+    "focac-2024": {
+      "checked": "sections"
+    },
+    "aiddata-2025": {
+      "tier": 3,
+      "checked": "sections",
+      "note": "Research lab at William & Mary; the report is not peer-reviewed"
+    },
+    "piie-2025": {
+      "tier": 3,
+      "checked": "sections"
+    },
+    "csis-2025": {
+      "tier": 3,
+      "checked": "full"
+    },
+    "payne-2026": {
+      "tier": 3,
+      "checked": "full"
+    },
+    "fp-itsi-2024": {
+      "tier": 3,
+      "checked": "full"
+    },
+    "stl-2026": {
+      "tier": 3,
+      "checked": "page",
+      "note": "A company's own announcement on LinkedIn; no independent confirmation was found"
+    },
+    "ggpc-gf3-release": {
+      "tier": 3,
+      "checked": "page",
+      "note": "The Center's own page, used to describe what the Center asks of its authors"
+    },
+    "ggpc-statecraft": {
+      "tier": 3,
+      "checked": "page",
+      "note": "The Center's own page, used to describe what the Center asks of its authors"
+    },
+    "ggpc-policymakers": {
+      "tier": 3,
+      "checked": "page",
+      "note": "The Center's own page, used to describe what the Center asks of its authors"
+    },
+    "aiyar2024": {
+      "checked": "abstract",
+      "note": "The working-paper version was also consulted for the description of the data"
+    },
+    "gao-2025": {
+      "checked": "page",
+      "note": "GAO's summary of the report"
+    },
+    "dfc-lobito-2025": {
+      "checked": "page",
+      "note": "The release gives no loan amounts; the paper takes those from the Payne Institute working paper"
+    },
+    "ustda-2024": {
+      "checked": "page",
+      "note": "The release gives no grant amount"
+    },
+    "xi-celac-2025": {
+      "checked": "page",
+      "note": "Full text of the speech as published by China's state news agency"
+    },
+    "changsha-2025": {
+      "checked": "page"
+    },
+    "xinhua-minerals-2026": {
+      "checked": "page",
+      "note": "State news agency report of a Ministry of Commerce announcement"
+    },
+    "mofcom-2026": {
+      "checked": "page",
+      "note": "State news agency report carried on the State Council's website"
+    },
+    "mfgdive-2024": {
+      "tier": 3,
+      "checked": "page",
+      "note": "Trade press. Used only for the size of the Kenya feasibility grant; the company's own announcement in 2024 gave the same figure"
+    }
   },
   "not_confirmed_intro": "The paper says so in the text wherever one of these gaps matters.",
   "not_confirmed": [
     "**ITSI semiconductor projects.** No public record was found of a project financed by the ITSI Fund in any partner country beyond the OECD reviews. Absence from the public record is not proof that none exists.",
     "**ITSI after fiscal year 2027.** No public statement was found on whether the Fund will be extended, replaced or allowed to lapse.",
     "**The Western Hemisphere Semiconductor Initiative after 2026.** No public update on the program was found after its 2024 announcement.",
-    "**Kenya.** No award under the 2024 joint statement was found. The feasibility study's contractor is known only from the company's own announcement."
+    "**Kenya.** No award under the 2024 joint statement was found. The feasibility study's contractor is known only from the company's own announcement, and the size of the study grant only from trade press and the company."
   ],
   "not_cited_intro": "These were read while preparing the paper and are not cited in it.",
   "not_cited": [
     "Robert M. Gates, *Exercise of Power* (Knopf, 2020). Background on the Center's view of nonmilitary power; the paper quotes the Center's own pages instead.",
     "Gates Global Policy Center, *Gates Forum III* volume (2024). Background on what the Center publishes.",
-    "GAO-26-107882 (December 2025), an earlier report on CHIPS Act implementation. The paper relies on the August 2026 report, which is more recent.",
     "Gereffi, Lim and Lee, \"Trade policies, firm strategies, and adaptive reconfigurations of global value chains,\" *Journal of International Business Policy* (2021). No abstract was available and the paper did not need it.",
-    "A speech by Secretary Blinken on technology diplomacy and a State Department page describing the ITSI Fund were dropped because neither could be opened and confirmed."
+    "A speech by Secretary Blinken on technology diplomacy and a State Department page describing the ITSI Fund were dropped because neither could be opened and confirmed.",
+    "Reuters, \"China offers Latin America and the Caribbean billions in bid to rival US influence\" (May 13, 2025). Cited in the first draft. The article could not be opened, so the paper now cites the text of the speech it reported."
   ]
 }

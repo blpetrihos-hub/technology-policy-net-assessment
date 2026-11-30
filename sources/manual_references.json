@@ -949,36 +949,6 @@
   "URL": "https://www.gatesglobalpolicy.org/informing-policymakers"
  },
  {
-  "id": "reuters-celac-2025",
-  "type": "article-newspaper",
-  "title": "China Offers Latin America and the Caribbean Billions in Bid to Rival US Influence",
-  "author": [
-   {
-    "family": "Baptista",
-    "given": "Eduardo"
-   },
-   {
-    "family": "Cash",
-    "given": "Joe"
-   },
-   {
-    "family": "Lee",
-    "given": "Liz"
-   }
-  ],
-  "container-title": "Reuters",
-  "issued": {
-   "date-parts": [
-    [
-     2025,
-     5,
-     13
-    ]
-   ]
-  },
-  "URL": "https://www.reuters.com/world/china-latin-america-trade-exceeded-500-billion-2024-2025-05-13/"
- },
- {
   "id": "fp-itsi-2024",
   "type": "article-magazine",
   "title": "U.S. Adds India to Its Global Semiconductor Alliance",
@@ -1095,5 +1065,91 @@
    ]
   },
   "URL": "https://2021-2025.state.gov/new-partnership-with-mexico-to-explore-semiconductor-supply-chain-opportunities/"
+ },
+ {
+  "id": "xi-celac-2025",
+  "type": "webpage",
+  "title": "Full Text: President Xi's Keynote Speech at the Opening Ceremony of the Fourth Ministerial Meeting of the China-CELAC Forum",
+  "title-short": "Keynote Speech at the Fourth Ministerial Meeting of the China-CELAC Forum",
+  "author": [
+   {
+    "family": "Xi",
+    "given": "Jinping"
+   }
+  ],
+  "container-title": "Xinhua",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     13
+    ]
+   ]
+  },
+  "URL": "https://english.news.cn/20250513/2d9c7e8de4eb40ec873c314793ec880b/c.html"
+ },
+ {
+  "id": "changsha-2025",
+  "type": "webpage",
+  "title": "China-Africa Changsha Declaration on Upholding Solidarity and Cooperation of the Global South",
+  "title-short": "China-Africa Changsha Declaration",
+  "author": [
+   {
+    "literal": "Ministry of Foreign Affairs of the People's Republic of China"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     6,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.mfa.gov.cn/eng/zy/gb/202506/t20250611_11645736.html"
+ },
+ {
+  "id": "xinhua-minerals-2026",
+  "type": "webpage",
+  "title": "China Continues Suspending Part of Control Measures on Dual-Use Items Export to U.S.",
+  "author": [
+   {
+    "literal": "Xinhua"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     24
+    ]
+   ]
+  },
+  "URL": "https://english.news.cn/20261124/826a5769e61d4d5aa14d256dbfb9fc20/c.html"
+ },
+ {
+  "id": "mfgdive-2024",
+  "type": "article-newspaper",
+  "title": "Kenya Could Be First African Country to Receive CHIPS Funding",
+  "author": [
+   {
+    "family": "Anselmo",
+    "given": "Joelle"
+   }
+  ],
+  "container-title": "Manufacturing Dive",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     30
+    ]
+   ]
+  },
+  "URL": "https://www.manufacturingdive.com/news/us-kenya-to-boost-semiconductor-workforce-chips-act-micron-globalfoundries/717387/"
  }
 ]

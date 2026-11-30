@@ -145,16 +145,20 @@ def main() -> None:
         "",
         f"- **Tier 1** ({len(rows[1])} sources): peer-reviewed journal articles and university press books.",
         f"- **Tier 2** ({len(rows[2])} sources): official statistics, statutes and rules, and reports and statements by governments and international organizations.",
-        f"- **Tier 3** ({len(rows[3])} sources): research institutes, news reporting and one company announcement.",
+        f"- **Tier 3** ({len(rows[3])} sources): research institutes, news reporting, the Center's own pages and one company announcement.",
         "",
         "The level of checking is one of the following.",
         "",
         f"- **Full text read** ({counts['full']}) or **relevant sections of the full text read** ({counts['sections']}): the passages the paper relies on were read in the document itself.",
         f"- **Page read in full** ({counts['page']}): a short web page, such as a press statement, read whole.",
-        f"- **Published abstract** ({counts['abstract']}): the paper attributes to the source only what its abstract states.",
-        f"- **Bibliographic record only** ({counts['record']}): the source's existence, authors, title and venue were confirmed. Its content has not yet been checked against what the paper says about it.",
-        "",
+        f"- **Published abstract** ({counts['abstract']}): the paper attributes to the source only what its abstract, or for a book its publisher's description, states.",
     ]
+    if counts["record"]:
+        out.append(
+            f"- **Bibliographic record only** ({counts['record']}): the source's existence, authors, title and venue were confirmed. "
+            "Its content has not yet been checked against what the paper says about it."
+        )
+    out.append("")
     for tier in (1, 2, 3):
         out += [f"# {TIER_NAMES[tier]}", "", TIER_INTRO[tier], ""]
         out += ["| Source | How it was checked | Where it is used |", "|:------------------------------------------------|:------------------------|:-------------|"]

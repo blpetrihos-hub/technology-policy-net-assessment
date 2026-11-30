@@ -115,6 +115,54 @@ def build_pdf() -> Path:
     return out
 
 
+def slug(heading: str) -> str:
+    """The id pandoc gives a heading: lower case, punctuation dropped, spaces to hyphens."""
+    text = re.sub(r"[^\w\s\-.]", "", heading.lower())
+    return re.sub(r"\s+", "-", text.strip())
+
+
+def check_paper() -> None:
+    """Stop the build if a cross-reference or citation in the paper is wrong.
+
+    Section references must be written as links, such as [section 4](#the-chips-and-science-act),
+    so that the number can be checked against the order of the headings.
+    """
+    text = PAPER.read_text(encoding="utf-8")
+    problems: list[str] = []
+
+    numbers: dict[str, int] = {}
+    count = 0
+    for match in re.finditer(r"(?m)^# (.+?)(?:\s*\{(.*)\})?\s*$", text):
+        if match.group(2) and ".unnumbered" in match.group(2):
+            continue
+        count += 1
+        numbers[slug(match.group(1))] = count
+    for match in re.finditer(r"\[(?:[Ss]ections? )?(\d+)\]\(#([\w\-.]+)\)", text):
+        number, target = int(match.group(1)), match.group(2)
+        if numbers.get(target) != number:
+            problems.append(f"'{match.group(0)}' points to section {numbers.get(target, 'that does not exist')}")
+    unlinked = re.sub(r"\[(?:[Ss]ections? )?\d+\]\(#[\w\-.]+\)", "", text)
+    # Lower case only: "Section 232" with a capital is a statute, not a part of this paper.
+    for match in re.finditer(r"\bsections? \d+", unlinked):
+        problems.append(f"'{match.group(0)}' is not written as a link, so its number cannot be checked")
+
+    refs = {r["id"] for r in json.loads(REFS.read_text(encoding="utf-8"))}
+    for key in sorted(set(re.findall(r"@([A-Za-z0-9_\-]+)", text)) - refs):
+        problems.append(f"citation @{key} has no entry in paper/references.json")
+
+    for label in ("Figure", "Table"):
+        captions = [int(n) for n in re.findall(rf"(?m)^(?:!\[|Table: ){label} (\d+)\.", text)]
+        if captions != list(range(1, len(captions) + 1)):
+            problems.append(f"{label} captions are numbered {captions}")
+        prose = re.sub(r"(?m)^!\[.*$", "", text)  # a caption may name a figure in its source
+        for n in sorted({int(n) for n in re.findall(rf"{label} (\d+)", prose)} - set(captions)):
+            problems.append(f"the text mentions {label} {n}, which has no caption")
+
+    if problems:
+        sys.exit("paper/paper.md failed its checks:\n  - " + "\n  - ".join(problems))
+    print(f"Checks passed: {count} numbered sections, cross-references, citations, figure and table numbers")
+
+
 def paper_stats() -> dict[str, str]:
     text = PAPER.read_text(encoding="utf-8")
     body = text.split("# References", 1)[0]
@@ -233,6 +281,7 @@ def build_site(pdf: Path | None) -> None:
 def main() -> None:
     target = sys.argv[1] if len(sys.argv) > 1 else "all"
     BUILD.mkdir(exist_ok=True)
+    check_paper()
     pdf = None
     if target in ("all", "pdf"):
         pdf = build_pdf()
