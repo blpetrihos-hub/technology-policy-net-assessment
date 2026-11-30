@@ -1,0 +1,15 @@
+# Local environment and scratch output
+.venv/
+build/
+__pycache__/
+*.pyc
+
+# Download caches and working notes. The caches are rebuilt on demand, and the
+# abstracts are the publishers' text, so they are not republished here.
+sources/csl_cache.json
+sources/crossref_cache.json
+sources/abstracts.txt
+sources/fetch_abstracts.py
+sources/search_crossref.py
+sources/verify_sources.py
+sources/find_passage.py

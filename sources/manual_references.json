@@ -1,0 +1,1099 @@
+[
+ {
+  "id": "gates2020",
+  "type": "book",
+  "title": "Exercise of Power: American Failures, Successes, and a New Path Forward in the Post-Cold War World",
+  "author": [
+   {
+    "family": "Gates",
+    "given": "Robert M."
+   }
+  ],
+  "publisher": "Alfred A. Knopf",
+  "publisher-place": "New York",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  }
+ },
+ {
+  "id": "crs-chips-faq",
+  "type": "report",
+  "title": "Frequently Asked Questions: CHIPS Act of 2022 Provisions and Implementation",
+  "author": [
+   {
+    "family": "Blevins",
+    "given": "Emily G."
+   },
+   {
+    "family": "Kwon",
+    "given": "Yong W."
+   },
+   {
+    "family": "Sutter",
+    "given": "Karen M."
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R47523",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     25
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R47523",
+  "title-short": "CHIPS Act of 2022 Provisions and Implementation"
+ },
+ {
+  "id": "crs-fabs-2026",
+  "type": "report",
+  "title": "Semiconductor Fabrication Facilities Funded by the CHIPS Act: Project Status and Considerations for Congress",
+  "author": [
+   {
+    "family": "Kwon",
+    "given": "Yong W."
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R49031",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     14
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R49031"
+ },
+ {
+  "id": "crs-wh-2026",
+  "type": "report",
+  "title": "U.S. Foreign Policy in the Western Hemisphere: Issues for Congress",
+  "author": [
+   {
+    "family": "Akhtar",
+    "given": "Shayerah I."
+   },
+   {
+    "family": "Casey",
+    "given": "Christopher A."
+   },
+   {
+    "family": "Cimino-Isaacs",
+    "given": "Cathleen D."
+   },
+   {
+    "family": "Davis-Castro",
+    "given": "Carla Y."
+   },
+   {
+    "family": "Kitamura",
+    "given": "Kyla H."
+   },
+   {
+    "family": "Klein",
+    "given": "Joshua"
+   },
+   {
+    "family": "Meyer",
+    "given": "Peter J."
+   },
+   {
+    "family": "Rios",
+    "given": "Karla I."
+   },
+   {
+    "family": "Seelke",
+    "given": "Clare Ribando"
+   },
+   {
+    "family": "Senger",
+    "given": "Shelby B."
+   },
+   {
+    "family": "Sutherland",
+    "given": "Michael D."
+   },
+   {
+    "family": "Trachtenberg",
+    "given": "Danielle M."
+   },
+   {
+    "family": "Wong",
+    "given": "Liana"
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R48960",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     26
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R48960"
+ },
+ {
+  "id": "crs-h200-2026",
+  "type": "report",
+  "title": "Legal Authority for Export Controls and Tariffs on Semiconductor Chips Sold to China",
+  "author": [
+   {
+    "family": "Elsea",
+    "given": "Jennifer K."
+   },
+   {
+    "family": "Zirpoli",
+    "given": "Christopher T."
+   }
+  ],
+  "genre": "CRS Legal Sidebar",
+  "number": "LSB11409",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     23
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/LSB11409"
+ },
+ {
+  "id": "crs-dfc-2026",
+  "type": "report",
+  "title": "U.S. International Development Finance Corporation (DFC)",
+  "author": [
+   {
+    "family": "Akhtar",
+    "given": "Shayerah I."
+   },
+   {
+    "family": "Brown",
+    "given": "Nick M."
+   }
+  ],
+  "genre": "CRS In Focus",
+  "number": "IF11436",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     1
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/IF11436"
+ },
+ {
+  "id": "crs-agoa-2026",
+  "type": "report",
+  "title": "African Growth and Opportunity Act (AGOA)",
+  "author": [
+   {
+    "family": "Wong",
+    "given": "Liana"
+   }
+  ],
+  "genre": "CRS In Focus",
+  "number": "IF10149",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     16
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/IF10149"
+ },
+ {
+  "id": "gao-2025",
+  "type": "report",
+  "title": "Semiconductors: Information on Projects Funded to Strengthen U.S. Supply Chain",
+  "author": [
+   {
+    "literal": "U.S. Government Accountability Office"
+   }
+  ],
+  "number": "GAO-26-107882",
+  "publisher": "GAO",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.gao.gov/products/gao-26-107882"
+ },
+ {
+  "id": "gao-2026",
+  "type": "report",
+  "title": "Semiconductors: Commerce Needs Plan to Meet CHIPS for America R&D Requirements",
+  "author": [
+   {
+    "literal": "U.S. Government Accountability Office"
+   }
+  ],
+  "number": "GAO-26-109121",
+  "publisher": "GAO",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     6
+    ]
+   ]
+  },
+  "URL": "https://www.gao.gov/products/gao-26-109121"
+ },
+ {
+  "id": "state-costarica-2023",
+  "type": "webpage",
+  "title": "New Partnership with Costa Rica to Explore Semiconductor Supply Chain Opportunities",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     7,
+     14
+    ]
+   ]
+  },
+  "URL": "https://2021-2025.state.gov/new-partnership-with-costa-rica-to-explore-semiconductor-supply-chain-opportunities/"
+ },
+ {
+  "id": "state-whsi-2024",
+  "type": "webpage",
+  "title": "U.S. Department of State and Inter-American Development Bank Collaborate on Semiconductor Initiative in the Western Hemisphere",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     17
+    ]
+   ]
+  },
+  "URL": "https://2021-2025.state.gov/u-s-department-of-state-and-inter-american-development-bank-collaborate-on-semiconductor-initiative-in-the-western-hemisphere/"
+ },
+ {
+  "id": "wh-kenya-2024",
+  "type": "webpage",
+  "title": "Joint Statement by President Biden and President William Ruto of Kenya",
+  "author": [
+   {
+    "literal": "The White House"
+   }
+  ],
+  "container-title": "The American Presidency Project",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     23
+    ]
+   ]
+  },
+  "URL": "https://www.presidency.ucsb.edu/documents/joint-statement-president-biden-and-president-william-ruto-kenya"
+ },
+ {
+  "id": "ustda-2024",
+  "type": "webpage",
+  "title": "USTDA Partners with Kenya to Boost Semiconductor Manufacturing",
+  "author": [
+   {
+    "literal": "U.S. Trade and Development Agency"
+   }
+  ],
+  "genre": "Press release",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     24
+    ]
+   ]
+  },
+  "URL": "https://ustda.gov/ustda-partners-with-kenya-to-boost-semiconductor-manufacturing/"
+ },
+ {
+  "id": "stl-2026",
+  "type": "webpage",
+  "title": "A Major Leap Forward for Africa's Semiconductor Future",
+  "author": [
+   {
+    "literal": "Semiconductor Technologies Limited"
+   }
+  ],
+  "genre": "Company announcement",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.linkedin.com/posts/semiconductor-technologies-limited_anitrac-stl-ustda-activity-7526264875195752448-NYFh"
+ },
+ {
+  "id": "bis-remote-2026",
+  "type": "legislation",
+  "title": "Addressing Remote Access to Advanced Semiconductors",
+  "author": [
+   {
+    "literal": "Bureau of Industry and Security"
+   }
+  ],
+  "container-title": "Federal Register",
+  "volume": "91",
+  "page": "74970",
+  "genre": "Interim final rule",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ]
+  },
+  "URL": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+ },
+ {
+  "id": "bis-affiliates-2026",
+  "type": "legislation",
+  "title": "Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
+  "author": [
+   {
+    "literal": "Bureau of Industry and Security"
+   }
+  ],
+  "container-title": "Federal Register",
+  "volume": "91",
+  "page": "70789",
+  "genre": "Final rule; stay",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed"
+ },
+ {
+  "id": "treasury-coins-2026",
+  "type": "legislation",
+  "title": "Outbound Investment Security Program Regulations",
+  "author": [
+   {
+    "literal": "U.S. Department of the Treasury"
+   }
+  ],
+  "container-title": "Federal Register",
+  "volume": "91",
+  "page": "67396",
+  "genre": "Proposed rule",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     26
+    ]
+   ]
+  },
+  "URL": "https://www.federalregister.gov/documents/2026/10/26/2026-21786/outbound-investment-security-program-regulations"
+ },
+ {
+  "id": "dfc-2025",
+  "type": "webpage",
+  "title": "DFC Secures Expanded Authorities with FY26 NDAA Signed into Law",
+  "author": [
+   {
+    "literal": "U.S. International Development Finance Corporation"
+   }
+  ],
+  "genre": "Press release",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     18
+    ]
+   ]
+  },
+  "URL": "https://www.dfc.gov/media/press-releases/dfc-secures-expanded-authorities-fy26-ndaa-signed-law"
+ },
+ {
+  "id": "dfc-lobito-2025",
+  "type": "webpage",
+  "title": "DFC CEO Ben Black Signs Loan Agreement for Lobito Atlantic Railway, Securing Critical Minerals for Mutual U.S.–Africa Benefit",
+  "author": [
+   {
+    "literal": "U.S. International Development Finance Corporation"
+   }
+  ],
+  "genre": "Press release",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     17
+    ]
+   ]
+  },
+  "URL": "https://www.dfc.gov/media/press-releases/dfc-ceo-ben-black-signs-loan-agreement-lobito-atlantic-railway-securing"
+ },
+ {
+  "id": "state-africa-2026",
+  "type": "speech",
+  "title": "America First in Africa",
+  "author": [
+   {
+    "family": "Checker",
+    "given": "Nick"
+   }
+  ],
+  "publisher": "U.S. Department of State, Bureau of African Affairs",
+  "event-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     19
+    ]
+   ]
+  },
+  "URL": "https://www.state.gov/releases/bureau-of-african-affairs/2026/03/america-first-in-africa"
+ },
+ {
+  "id": "ustr-2026",
+  "type": "webpage",
+  "title": "Ambassador Greer Issues Statement on the USMCA Joint Review",
+  "author": [
+   {
+    "literal": "Office of the United States Trade Representative"
+   }
+  ],
+  "genre": "Press release",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     1
+    ]
+   ]
+  },
+  "URL": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review"
+ },
+ {
+  "id": "unctad-2026",
+  "type": "report",
+  "title": "World Investment Report 2026: International Investment in a Turbulent Era",
+  "author": [
+   {
+    "literal": "UNCTAD"
+   }
+  ],
+  "publisher": "United Nations",
+  "publisher-place": "Geneva",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://unctad.org/publication/world-investment-report-2026-international-investment-turbulent-era",
+  "number": "UNCTAD/WIR/2026"
+ },
+ {
+  "id": "eclac-2026",
+  "type": "report",
+  "title": "Foreign Direct Investment in Latin America and the Caribbean, 2026: Navigating the New Global Context. Executive Summary",
+  "author": [
+   {
+    "literal": "ECLAC"
+   }
+  ],
+  "publisher": "United Nations",
+  "publisher-place": "Santiago",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://repositorio.cepal.org/server/api/core/bitstreams/d2b58f62-2f67-4632-be82-4ca64705d9fb/content"
+ },
+ {
+  "id": "nsb-2026",
+  "type": "report",
+  "title": "Science and Engineering Indicators 2026: The State of U.S. Science and Engineering",
+  "author": [
+   {
+    "literal": "National Science Board"
+   }
+  ],
+  "number": "NSB-SEP-2026-1",
+  "publisher": "National Science Foundation",
+  "publisher-place": "Alexandria, VA",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     4
+    ]
+   ]
+  },
+  "URL": "https://ncses.nsf.gov/pubs/nsbsep20261"
+ },
+ {
+  "id": "iea-2026",
+  "type": "report",
+  "title": "Global Critical Minerals Outlook 2026",
+  "author": [
+   {
+    "literal": "International Energy Agency"
+   }
+  ],
+  "publisher": "IEA",
+  "publisher-place": "Paris",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://www.iea.org/reports/global-critical-minerals-outlook-2026"
+ },
+ {
+  "id": "oecd-cr-2026",
+  "type": "report",
+  "title": "Promoting the Development of the Semiconductor Ecosystem in Costa Rica",
+  "author": [
+   {
+    "literal": "OECD"
+   }
+  ],
+  "publisher": "OECD Publishing",
+  "publisher-place": "Paris",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1787/35fe6797-en"
+ },
+ {
+  "id": "oecd-mx-2026",
+  "type": "report",
+  "title": "Promoting the Development of the Semiconductor Ecosystem in Mexico",
+  "author": [
+   {
+    "literal": "OECD"
+   }
+  ],
+  "publisher": "OECD Publishing",
+  "publisher-place": "Paris",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1787/02c81dec-en"
+ },
+ {
+  "id": "focac-2024",
+  "type": "webpage",
+  "title": "Forum on China-Africa Cooperation Beijing Action Plan (2025–2027)",
+  "author": [
+   {
+    "literal": "Ministry of Foreign Affairs of the People's Republic of China"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     5
+    ]
+   ]
+  },
+  "URL": "https://www.mfa.gov.cn/eng/xw/zyxw/202409/t20240905_11485719.html"
+ },
+ {
+  "id": "mofcom-2026",
+  "type": "webpage",
+  "title": "China Implements Historic Zero Tariffs for All African Nations with Diplomatic Ties",
+  "author": [
+   {
+    "literal": "Xinhua"
+   }
+  ],
+  "container-title": "State Council of the People’s Republic of China",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     1
+    ]
+   ]
+  },
+  "URL": "https://english.www.gov.cn/policies/policywatch/202605/01/content_WS69f45e35c6d00ca5f9a0ac01.html"
+ },
+ {
+  "id": "aiddata-2025",
+  "type": "report",
+  "title": "Chasing China: Learning to Play by Beijing's Global Lending Rules",
+  "author": [
+   {
+    "family": "Parks",
+    "given": "Bradley C."
+   },
+   {
+    "family": "Zhang",
+    "given": "Sheng"
+   },
+   {
+    "family": "Escobar",
+    "given": "Brooke"
+   },
+   {
+    "family": "Walsh",
+    "given": "Katherine"
+   },
+   {
+    "family": "Fedorochko",
+    "given": "Rory"
+   },
+   {
+    "family": "Vlasto",
+    "given": "Lydia"
+   },
+   {
+    "family": "Zimmerman",
+    "given": "Jacqueline"
+   },
+   {
+    "family": "Sickell",
+    "given": "Julie"
+   },
+   {
+    "family": "Bury",
+    "given": "Emma"
+   },
+   {
+    "family": "Joshi",
+    "given": "Ameya"
+   },
+   {
+    "family": "Thome",
+    "given": "Lea"
+   },
+   {
+    "family": "Pandey",
+    "given": "Oshin"
+   },
+   {
+    "family": "Raja Manuri Venkata",
+    "given": "Pavan Raghavendra"
+   }
+  ],
+  "publisher": "AidData at William & Mary",
+  "publisher-place": "Williamsburg, VA",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.aiddata.org/publications/chasing-china"
+ },
+ {
+  "id": "piie-2025",
+  "type": "report",
+  "title": "Industrial Policy through the CHIPS and Science Act: A Preliminary Report",
+  "author": [
+   {
+    "family": "Hufbauer",
+    "given": "Gary Clyde"
+   },
+   {
+    "family": "Hogan",
+    "given": "Megan"
+   }
+  ],
+  "genre": "PIIE Briefing",
+  "number": "25-1",
+  "publisher": "Peterson Institute for International Economics",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1
+    ]
+   ]
+  },
+  "URL": "https://www.piie.com/publications/piie-briefings/2025/industrial-policy-through-chips-and-science-act-preliminary-report"
+ },
+ {
+  "id": "csis-2025",
+  "type": "report",
+  "title": "Latin America's Role in De-Risking Semiconductor Supply Chains",
+  "author": [
+   {
+    "family": "Berg",
+    "given": "Ryan C."
+   },
+   {
+    "family": "Bledsoe",
+    "given": "Rubi"
+   }
+  ],
+  "genre": "CSIS Brief",
+  "publisher": "Center for Strategic and International Studies",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     22
+    ]
+   ]
+  },
+  "URL": "https://www.csis.org/analysis/latin-americas-role-de-risking-semiconductor-supply-chains"
+ },
+ {
+  "id": "payne-2026",
+  "type": "report",
+  "title": "Risk Allocation and Traffic on the Rail Corridors Serving the Central African Copperbelt",
+  "author": [
+   {
+    "family": "Kamurai",
+    "given": "Clarkson"
+   },
+   {
+    "family": "Siaciti",
+    "given": "Nachinanga"
+   },
+   {
+    "family": "Bazilian",
+    "given": "Morgan"
+   }
+  ],
+  "genre": "Working paper",
+  "publisher": "Payne Institute for Public Policy, Colorado School of Mines",
+  "publisher-place": "Golden, CO",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ]
+  },
+  "URL": "https://payneinstitute.mines.edu/risk-allocation-and-traffic-on-the-rail-corridors-serving-the-central-african-copperbelt/"
+ },
+ {
+  "id": "ggpc-gf3-volume",
+  "type": "report",
+  "title": "Sanctions and the Symphony of Power: Revitalizing American Economic Statecraft",
+  "author": [
+   {
+    "literal": "Gates Global Policy Center and William & Mary Global Research Institute"
+   }
+  ],
+  "genre": "Gates Forum 3 research volume",
+  "publisher": "Global Research Institute, William & Mary",
+  "publisher-place": "Williamsburg, VA",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.wm.edu/offices/global-research/about/research-portfolio/current-cohorts/rmg-american-statecraft/gates-forums/gates-forum-3/gf3-full-research-volume.pdf"
+ },
+ {
+  "id": "ggpc-gf3-release",
+  "type": "webpage",
+  "title": "Press Release: GF3 Report",
+  "author": [
+   {
+    "literal": "Gates Global Policy Center"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     10
+    ]
+   ]
+  },
+  "URL": "https://www.gatesglobalpolicy.org/press-release-gates-third-recommendations-report-for-rebuilding-our-national-security-and-competitiveness-toolkit"
+ },
+ {
+  "id": "ggpc-statecraft",
+  "type": "webpage",
+  "title": "Robert M. Gates Initiative in American Statecraft",
+  "author": [
+   {
+    "literal": "Gates Global Policy Center"
+   }
+  ],
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     30
+    ]
+   ]
+  },
+  "URL": "https://www.gatesglobalpolicy.org/statecraft-initiative"
+ },
+ {
+  "id": "ggpc-policymakers",
+  "type": "webpage",
+  "title": "Informing Policymakers",
+  "author": [
+   {
+    "literal": "Gates Global Policy Center"
+   }
+  ],
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     30
+    ]
+   ]
+  },
+  "URL": "https://www.gatesglobalpolicy.org/informing-policymakers"
+ },
+ {
+  "id": "reuters-celac-2025",
+  "type": "article-newspaper",
+  "title": "China Offers Latin America and the Caribbean Billions in Bid to Rival US Influence",
+  "author": [
+   {
+    "family": "Baptista",
+    "given": "Eduardo"
+   },
+   {
+    "family": "Cash",
+    "given": "Joe"
+   },
+   {
+    "family": "Lee",
+    "given": "Liz"
+   }
+  ],
+  "container-title": "Reuters",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     13
+    ]
+   ]
+  },
+  "URL": "https://www.reuters.com/world/china-latin-america-trade-exceeded-500-billion-2024-2025-05-13/"
+ },
+ {
+  "id": "fp-itsi-2024",
+  "type": "article-magazine",
+  "title": "U.S. Adds India to Its Global Semiconductor Alliance",
+  "container-title": "Foreign Policy",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     8
+    ]
+   ]
+  },
+  "URL": "https://foreignpolicy.com/2024/09/08/us-itsi-semiconductor-chips-india-manufacturing-state-department/",
+  "author": [
+   {
+    "family": "Iyengar",
+    "given": "Rishi"
+   }
+  ]
+ },
+ {
+  "id": "crs-mexico-2026",
+  "type": "report",
+  "title": "Mexico: Background and Key Issues in U.S. Relations",
+  "author": [
+   {
+    "family": "Seelke",
+    "given": "Clare Ribando"
+   },
+   {
+    "family": "Trachtenberg",
+    "given": "Danielle M."
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R48859",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     23
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R48859"
+ },
+ {
+  "id": "crs-agoa-report-2026",
+  "type": "report",
+  "title": "African Growth and Opportunity Act (AGOA)",
+  "author": [
+   {
+    "family": "Wong",
+    "given": "Liana"
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R49187",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     14
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R49187"
+ },
+ {
+  "id": "state-panama-2023",
+  "type": "webpage",
+  "title": "New Partnership with Panama to Explore Semiconductor Supply-Chain Opportunities",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     7,
+     20
+    ]
+   ]
+  },
+  "URL": "https://2021-2025.state.gov/new-partnership-with-panama-to-explore-semiconductor-supply-chain-opportunities/"
+ },
+ {
+  "id": "state-mexico-2024",
+  "type": "webpage",
+  "title": "New Partnership with Mexico to Explore Semiconductor Supply Chain Opportunities",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     28
+    ]
+   ]
+  },
+  "URL": "https://2021-2025.state.gov/new-partnership-with-mexico-to-explore-semiconductor-supply-chain-opportunities/"
+ }
+]

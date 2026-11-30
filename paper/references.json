@@ -1,0 +1,2353 @@
+[
+ {
+  "type": "article-journal",
+  "title": "A digital cold war in Africa? Capitalist multiplicity, digital transformation, and shifting dependencies amid US–China tech rivalry",
+  "author": [
+   {
+    "family": "Åberg",
+    "given": "John H. S."
+   },
+   {
+    "family": "Peltola",
+    "given": "Motolani"
+   }
+  ],
+  "container-title": "Third World Quarterly",
+  "page": "1-26",
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "DOI": "10.1080/01436597.2025.2546668",
+  "id": "aberg2025",
+  "status": "advance online publication",
+  "title-short": "A digital cold war in Africa?"
+ },
+ {
+  "type": "article-journal",
+  "title": "New Economic Statecraft: Industrial Policy in an Era of Strategic Competition",
+  "author": [
+   {
+    "family": "Aggarwal",
+    "given": "Vinod K."
+   },
+   {
+    "family": "Reddie",
+    "given": "Andrew W."
+   }
+  ],
+  "container-title": "Issues & Studies",
+  "volume": "56",
+  "issue": "2",
+  "page": "2040006",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.1142/s1013251120400068",
+  "id": "aggarwal2020",
+  "title-short": "New Economic Statecraft"
+ },
+ {
+  "id": "aiddata-2025",
+  "type": "report",
+  "title": "Chasing China: Learning to Play by Beijing's Global Lending Rules",
+  "author": [
+   {
+    "family": "Parks",
+    "given": "Bradley C."
+   },
+   {
+    "family": "Zhang",
+    "given": "Sheng"
+   },
+   {
+    "family": "Escobar",
+    "given": "Brooke"
+   },
+   {
+    "family": "Walsh",
+    "given": "Katherine"
+   },
+   {
+    "family": "Fedorochko",
+    "given": "Rory"
+   },
+   {
+    "family": "Vlasto",
+    "given": "Lydia"
+   },
+   {
+    "family": "Zimmerman",
+    "given": "Jacqueline"
+   },
+   {
+    "family": "Sickell",
+    "given": "Julie"
+   },
+   {
+    "family": "Bury",
+    "given": "Emma"
+   },
+   {
+    "family": "Joshi",
+    "given": "Ameya"
+   },
+   {
+    "family": "Thome",
+    "given": "Lea"
+   },
+   {
+    "family": "Pandey",
+    "given": "Oshin"
+   },
+   {
+    "family": "Raja Manuri Venkata",
+    "given": "Pavan Raghavendra"
+   }
+  ],
+  "publisher": "AidData at William & Mary",
+  "publisher-place": "Williamsburg, VA",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.aiddata.org/publications/chasing-china"
+ },
+ {
+  "type": "article-journal",
+  "title": "Investing in friends: The role of geopolitical alignment in FDI flows",
+  "author": [
+   {
+    "family": "Aiyar",
+    "given": "Shekhar"
+   },
+   {
+    "family": "Malacrino",
+    "given": "Davide"
+   },
+   {
+    "family": "Presbitero",
+    "given": "Andrea F."
+   }
+  ],
+  "container-title": "European Journal of Political Economy",
+  "volume": "83",
+  "page": "102508",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.ejpoleco.2024.102508",
+  "id": "aiyar2024",
+  "title-short": "Investing in friends"
+ },
+ {
+  "type": "article-journal",
+  "title": "FDI and economic growth: the role of local financial markets",
+  "author": [
+   {
+    "family": "Alfaro",
+    "given": "Laura"
+   },
+   {
+    "family": "Chanda",
+    "given": "Areendam"
+   },
+   {
+    "family": "Kalemli-Ozcan",
+    "given": "Sebnem"
+   },
+   {
+    "family": "Sayek",
+    "given": "Selin"
+   }
+  ],
+  "container-title": "Journal of International Economics",
+  "volume": "64",
+  "issue": "1",
+  "page": "89-112",
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "DOI": "10.1016/s0022-1996(03)00081-3",
+  "id": "alfaro2004",
+  "title-short": "FDI and economic growth"
+ },
+ {
+  "type": "article-journal",
+  "title": "Africa’s roads to digital development: paving the way for Chinese structural power in the ICT sector?",
+  "author": [
+   {
+    "family": "Arnold",
+    "given": "Stephanie"
+   }
+  ],
+  "container-title": "Review of International Political Economy",
+  "volume": "31",
+  "issue": "4",
+  "page": "1148-1172",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1080/09692290.2023.2297363",
+  "id": "arnold2024",
+  "title-short": "Africa’s roads to digital development"
+ },
+ {
+  "type": "article-journal",
+  "title": "Foreign Direct Investment in Africa: The Role of Natural Resources, Market Size, Government Policy, Institutions and Political Instability",
+  "author": [
+   {
+    "family": "Asiedu",
+    "given": "Elizabeth"
+   }
+  ],
+  "container-title": "The World Economy",
+  "volume": "29",
+  "issue": "1",
+  "page": "63-77",
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "DOI": "10.1111/j.1467-9701.2006.00758.x",
+  "id": "asiedu2006",
+  "title-short": "Foreign Direct Investment in Africa"
+ },
+ {
+  "id": "bis-affiliates-2026",
+  "type": "legislation",
+  "title": "Extension of the Suspension of Expansion of End-User Controls for Affiliates of Certain Listed Entities",
+  "author": [
+   {
+    "literal": "Bureau of Industry and Security"
+   }
+  ],
+  "container-title": "Federal Register",
+  "volume": "91",
+  "page": "70789",
+  "genre": "Final rule; stay",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.federalregister.gov/documents/2026/11/09/2026-22793/extension-of-the-suspension-of-expansion-of-end-user-controls-for-affiliates-of-certain-listed"
+ },
+ {
+  "id": "bis-remote-2026",
+  "type": "legislation",
+  "title": "Addressing Remote Access to Advanced Semiconductors",
+  "author": [
+   {
+    "literal": "Bureau of Industry and Security"
+   }
+  ],
+  "container-title": "Federal Register",
+  "volume": "91",
+  "page": "74970",
+  "genre": "Interim final rule",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ]
+  },
+  "URL": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors"
+ },
+ {
+  "type": "article-journal",
+  "title": "How does foreign direct investment affect economic growth?",
+  "author": [
+   {
+    "family": "Borensztein",
+    "given": "E."
+   },
+   {
+    "family": "De Gregorio",
+    "given": "J."
+   },
+   {
+    "family": "Lee",
+    "given": "J-W."
+   }
+  ],
+  "container-title": "Journal of International Economics",
+  "volume": "45",
+  "issue": "1",
+  "page": "115-135",
+  "issued": {
+   "date-parts": [
+    [
+     1998
+    ]
+   ]
+  },
+  "DOI": "10.1016/s0022-1996(97)00033-0",
+  "id": "borensztein1998"
+ },
+ {
+  "type": "article-journal",
+  "title": "How the United States Marched the Semiconductor Industry into Its Trade War with China",
+  "author": [
+   {
+    "family": "Bown",
+    "given": "Chad P."
+   }
+  ],
+  "container-title": "East Asian Economic Review",
+  "volume": "24",
+  "issue": "4",
+  "page": "349-388",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.11644/kiep.eaer.2020.24.4.384",
+  "id": "bown2020"
+ },
+ {
+  "type": "article-journal",
+  "title": "Semiconductors and Modern Industrial Policy",
+  "author": [
+   {
+    "family": "Bown",
+    "given": "Chad P."
+   },
+   {
+    "family": "Wang",
+    "given": "Dan"
+   }
+  ],
+  "container-title": "Journal of Economic Perspectives",
+  "volume": "38",
+  "issue": "4",
+  "page": "81-110",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1257/jep.38.4.81",
+  "id": "bownwang2024"
+ },
+ {
+  "type": "article-journal",
+  "title": "Net Assessment: A Practical Guide",
+  "author": [
+   {
+    "family": "Bracken",
+    "given": "Paul"
+   }
+  ],
+  "container-title": "The US Army War College Quarterly: Parameters",
+  "volume": "36",
+  "issue": "1",
+  "issued": {
+   "date-parts": [
+    [
+     2006
+    ]
+   ]
+  },
+  "DOI": "10.55540/0031-1723.2285",
+  "id": "bracken2006"
+ },
+ {
+  "type": "article-journal",
+  "title": "A critical look at Chinese ‘debt-trap diplomacy’: the rise of a meme",
+  "author": [
+   {
+    "family": "Brautigam",
+    "given": "Deborah"
+   }
+  ],
+  "container-title": "Area Development and Policy",
+  "volume": "5",
+  "issue": "1",
+  "page": "1-14",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.1080/23792949.2019.1689828",
+  "id": "brautigam2020",
+  "title-short": "A critical look at Chinese ‘debt-trap diplomacy’"
+ },
+ {
+  "type": "article-journal",
+  "title": "Economic transformation in Africa: What is the role of Chinese firms?",
+  "author": [
+   {
+    "family": "Calabrese",
+    "given": "Linda"
+   },
+   {
+    "family": "Tang",
+    "given": "Xiaoyang"
+   }
+  ],
+  "container-title": "Journal of International Development",
+  "volume": "35",
+  "issue": "1",
+  "page": "43-64",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.1002/jid.3664",
+  "id": "calabrese2023",
+  "title-short": "Economic transformation in Africa"
+ },
+ {
+  "type": "article-journal",
+  "title": "Foreign direct investment screening and congressional backlash politics in the United States",
+  "author": [
+   {
+    "family": "Canes-Wrone",
+    "given": "Brandice"
+   },
+   {
+    "family": "Mattioli",
+    "given": "Lauren"
+   },
+   {
+    "family": "Meunier",
+    "given": "Sophie"
+   }
+  ],
+  "container-title": "The British Journal of Politics and International Relations",
+  "volume": "22",
+  "issue": "4",
+  "page": "666-678",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.1177/1369148120947353",
+  "id": "caneswrone2020"
+ },
+ {
+  "id": "crs-agoa-2026",
+  "type": "report",
+  "title": "African Growth and Opportunity Act (AGOA)",
+  "author": [
+   {
+    "family": "Wong",
+    "given": "Liana"
+   }
+  ],
+  "genre": "CRS In Focus",
+  "number": "IF10149",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     16
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/IF10149"
+ },
+ {
+  "id": "crs-agoa-report-2026",
+  "type": "report",
+  "title": "African Growth and Opportunity Act (AGOA)",
+  "author": [
+   {
+    "family": "Wong",
+    "given": "Liana"
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R49187",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     14
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R49187"
+ },
+ {
+  "id": "crs-chips-faq",
+  "type": "report",
+  "title": "Frequently Asked Questions: CHIPS Act of 2022 Provisions and Implementation",
+  "author": [
+   {
+    "family": "Blevins",
+    "given": "Emily G."
+   },
+   {
+    "family": "Kwon",
+    "given": "Yong W."
+   },
+   {
+    "family": "Sutter",
+    "given": "Karen M."
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R47523",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     4,
+     25
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R47523",
+  "title-short": "CHIPS Act of 2022 Provisions and Implementation"
+ },
+ {
+  "id": "crs-dfc-2026",
+  "type": "report",
+  "title": "U.S. International Development Finance Corporation (DFC)",
+  "author": [
+   {
+    "family": "Akhtar",
+    "given": "Shayerah I."
+   },
+   {
+    "family": "Brown",
+    "given": "Nick M."
+   }
+  ],
+  "genre": "CRS In Focus",
+  "number": "IF11436",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     1
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/IF11436"
+ },
+ {
+  "id": "crs-fabs-2026",
+  "type": "report",
+  "title": "Semiconductor Fabrication Facilities Funded by the CHIPS Act: Project Status and Considerations for Congress",
+  "author": [
+   {
+    "family": "Kwon",
+    "given": "Yong W."
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R49031",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     14
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R49031",
+  "title-short": "Semiconductor Fabrication Facilities Funded by the CHIPS Act"
+ },
+ {
+  "id": "crs-h200-2026",
+  "type": "report",
+  "title": "Legal Authority for Export Controls and Tariffs on Semiconductor Chips Sold to China",
+  "author": [
+   {
+    "family": "Elsea",
+    "given": "Jennifer K."
+   },
+   {
+    "family": "Zirpoli",
+    "given": "Christopher T."
+   }
+  ],
+  "genre": "CRS Legal Sidebar",
+  "number": "LSB11409",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     23
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/LSB11409"
+ },
+ {
+  "id": "crs-mexico-2026",
+  "type": "report",
+  "title": "Mexico: Background and Key Issues in U.S. Relations",
+  "author": [
+   {
+    "family": "Seelke",
+    "given": "Clare Ribando"
+   },
+   {
+    "family": "Trachtenberg",
+    "given": "Danielle M."
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R48859",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     9,
+     23
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R48859"
+ },
+ {
+  "id": "crs-wh-2026",
+  "type": "report",
+  "title": "U.S. Foreign Policy in the Western Hemisphere: Issues for Congress",
+  "author": [
+   {
+    "family": "Akhtar",
+    "given": "Shayerah I."
+   },
+   {
+    "family": "Casey",
+    "given": "Christopher A."
+   },
+   {
+    "family": "Cimino-Isaacs",
+    "given": "Cathleen D."
+   },
+   {
+    "family": "Davis-Castro",
+    "given": "Carla Y."
+   },
+   {
+    "family": "Kitamura",
+    "given": "Kyla H."
+   },
+   {
+    "family": "Klein",
+    "given": "Joshua"
+   },
+   {
+    "family": "Meyer",
+    "given": "Peter J."
+   },
+   {
+    "family": "Rios",
+    "given": "Karla I."
+   },
+   {
+    "family": "Seelke",
+    "given": "Clare Ribando"
+   },
+   {
+    "family": "Senger",
+    "given": "Shelby B."
+   },
+   {
+    "family": "Sutherland",
+    "given": "Michael D."
+   },
+   {
+    "family": "Trachtenberg",
+    "given": "Danielle M."
+   },
+   {
+    "family": "Wong",
+    "given": "Liana"
+   }
+  ],
+  "genre": "CRS Report",
+  "number": "R48960",
+  "publisher": "Congressional Research Service",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     26
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/crs-product/R48960",
+  "title-short": "U.S. Foreign Policy in the Western Hemisphere"
+ },
+ {
+  "id": "csis-2025",
+  "type": "report",
+  "title": "Latin America's Role in De-Risking Semiconductor Supply Chains",
+  "author": [
+   {
+    "family": "Berg",
+    "given": "Ryan C."
+   },
+   {
+    "family": "Bledsoe",
+    "given": "Rubi"
+   }
+  ],
+  "genre": "CSIS Brief",
+  "publisher": "Center for Strategic and International Studies",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     8,
+     22
+    ]
+   ]
+  },
+  "URL": "https://www.csis.org/analysis/latin-americas-role-de-risking-semiconductor-supply-chains"
+ },
+ {
+  "type": "article-journal",
+  "title": "Mapping the Characteristics of Foreign Investment Screening Mechanisms: The New PRISM Dataset",
+  "author": [
+   {
+    "family": "Bauerle Danzman",
+    "given": "Sarah"
+   },
+   {
+    "family": "Meunier",
+    "given": "Sophie"
+   }
+  ],
+  "container-title": "International Studies Quarterly",
+  "volume": "67",
+  "issue": "2",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.1093/isq/sqad026",
+  "id": "danzman2023",
+  "page": "sqad026",
+  "title-short": "Mapping the Characteristics of Foreign Investment Screening Mechanisms"
+ },
+ {
+  "id": "dfc-2025",
+  "type": "webpage",
+  "title": "DFC Secures Expanded Authorities with FY26 NDAA Signed into Law",
+  "author": [
+   {
+    "literal": "U.S. International Development Finance Corporation"
+   }
+  ],
+  "genre": "Press release",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     18
+    ]
+   ]
+  },
+  "URL": "https://www.dfc.gov/media/press-releases/dfc-secures-expanded-authorities-fy26-ndaa-signed-law"
+ },
+ {
+  "id": "dfc-lobito-2025",
+  "type": "webpage",
+  "title": "DFC CEO Ben Black Signs Loan Agreement for Lobito Atlantic Railway, Securing Critical Minerals for Mutual U.S.–Africa Benefit",
+  "author": [
+   {
+    "literal": "U.S. International Development Finance Corporation"
+   }
+  ],
+  "genre": "Press release",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     17
+    ]
+   ]
+  },
+  "URL": "https://www.dfc.gov/media/press-releases/dfc-ceo-ben-black-signs-loan-agreement-lobito-atlantic-railway-securing"
+ },
+ {
+  "type": "article-journal",
+  "title": "The Rise and Fall of Technological Leadership: General-Purpose Technology Diffusion and Economic Power Transitions",
+  "author": [
+   {
+    "family": "Ding",
+    "given": "Jeffrey"
+   }
+  ],
+  "container-title": "International Studies Quarterly",
+  "volume": "68",
+  "issue": "2",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1093/isq/sqae013",
+  "id": "ding2024",
+  "page": "sqae013",
+  "title-short": "The Rise and Fall of Technological Leadership"
+ },
+ {
+  "type": "book",
+  "title": "Technology and the Rise of Great Powers: How Diffusion Shapes Economic Competition",
+  "author": [
+   {
+    "family": "Ding",
+    "given": "Jeffrey"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1515/9780691260372",
+  "publisher": "Princeton University Press",
+  "id": "ding2024book",
+  "publisher-place": "Princeton, NJ",
+  "title-short": "Technology and the Rise of Great Powers"
+ },
+ {
+  "type": "article-journal",
+  "title": "Aid, China, and Growth: Evidence from a New Global Development Finance Dataset",
+  "author": [
+   {
+    "family": "Dreher",
+    "given": "Axel"
+   },
+   {
+    "family": "Fuchs",
+    "given": "Andreas"
+   },
+   {
+    "family": "Parks",
+    "given": "Bradley"
+   },
+   {
+    "family": "Strange",
+    "given": "Austin"
+   },
+   {
+    "family": "Tierney",
+    "given": "Michael J."
+   }
+  ],
+  "container-title": "American Economic Journal: Economic Policy",
+  "volume": "13",
+  "issue": "2",
+  "page": "135-174",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "DOI": "10.1257/pol.20180631",
+  "id": "dreher2021",
+  "title-short": "Aid, China, and Growth"
+ },
+ {
+  "type": "book",
+  "title": "Banking on Beijing: The Aims and Impacts of China's Overseas Development Program",
+  "author": [
+   {
+    "family": "Dreher",
+    "given": "Axel"
+   },
+   {
+    "family": "Fuchs",
+    "given": "Andreas"
+   },
+   {
+    "family": "Parks",
+    "given": "Bradley"
+   },
+   {
+    "family": "Strange",
+    "given": "Austin"
+   },
+   {
+    "family": "Tierney",
+    "given": "Michael J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "DOI": "10.1017/9781108564496",
+  "publisher": "Cambridge University Press",
+  "id": "dreher2022",
+  "publisher-place": "Cambridge",
+  "title-short": "Banking on Beijing"
+ },
+ {
+  "id": "eclac-2026",
+  "type": "report",
+  "title": "Foreign Direct Investment in Latin America and the Caribbean, 2026: Navigating the New Global Context. Executive Summary",
+  "author": [
+   {
+    "literal": "ECLAC"
+   }
+  ],
+  "publisher": "United Nations",
+  "publisher-place": "Santiago",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://repositorio.cepal.org/server/api/core/bitstreams/d2b58f62-2f67-4632-be82-4ca64705d9fb/content",
+  "title-short": "Foreign Direct Investment in Latin America and the Caribbean, 2026"
+ },
+ {
+  "type": "article-journal",
+  "title": "The return of industrial policy in data",
+  "author": [
+   {
+    "family": "Evenett",
+    "given": "Simon"
+   },
+   {
+    "family": "Jakubik",
+    "given": "Adam"
+   },
+   {
+    "family": "Martín",
+    "given": "Fernando"
+   },
+   {
+    "family": "Ruta",
+    "given": "Michele"
+   }
+  ],
+  "container-title": "The World Economy",
+  "volume": "47",
+  "issue": "7",
+  "page": "2762-2788",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1111/twec.13608",
+  "id": "evenett2024"
+ },
+ {
+  "type": "article-journal",
+  "title": "The US-China Trade War and Global Reallocations",
+  "author": [
+   {
+    "family": "Fajgelbaum",
+    "given": "Pablo"
+   },
+   {
+    "family": "Goldberg",
+    "given": "Pinelopi"
+   },
+   {
+    "family": "Kennedy",
+    "given": "Patrick"
+   },
+   {
+    "family": "Khandelwal",
+    "given": "Amit"
+   },
+   {
+    "family": "Taglioni",
+    "given": "Daria"
+   }
+  ],
+  "container-title": "American Economic Review: Insights",
+  "volume": "6",
+  "issue": "2",
+  "page": "295-312",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1257/aeri.20230094",
+  "id": "fajgelbaum2024"
+ },
+ {
+  "type": "article-journal",
+  "title": "Weaponized Interdependence: How Global Economic Networks Shape State Coercion",
+  "author": [
+   {
+    "family": "Farrell",
+    "given": "Henry"
+   },
+   {
+    "family": "Newman",
+    "given": "Abraham L."
+   }
+  ],
+  "container-title": "International Security",
+  "volume": "44",
+  "issue": "1",
+  "page": "42-79",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "DOI": "10.1162/isec_a_00351",
+  "id": "farrell2019"
+ },
+ {
+  "id": "focac-2024",
+  "type": "webpage",
+  "title": "Forum on China-Africa Cooperation Beijing Action Plan (2025–2027)",
+  "author": [
+   {
+    "literal": "Ministry of Foreign Affairs of the People's Republic of China"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     5
+    ]
+   ]
+  },
+  "URL": "https://www.mfa.gov.cn/eng/xw/zyxw/202409/t20240905_11485719.html"
+ },
+ {
+  "id": "fp-itsi-2024",
+  "type": "article-magazine",
+  "title": "U.S. Adds India to Its Global Semiconductor Alliance",
+  "container-title": "Foreign Policy",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     9,
+     8
+    ]
+   ]
+  },
+  "URL": "https://foreignpolicy.com/2024/09/08/us-itsi-semiconductor-chips-india-manufacturing-state-department/",
+  "author": [
+   {
+    "family": "Iyengar",
+    "given": "Rishi"
+   }
+  ]
+ },
+ {
+  "type": "article-journal",
+  "title": "Is US trade policy reshaping global supply chains?",
+  "author": [
+   {
+    "family": "Freund",
+    "given": "Caroline"
+   },
+   {
+    "family": "Mattoo",
+    "given": "Aaditya"
+   },
+   {
+    "family": "Mulabdic",
+    "given": "Alen"
+   },
+   {
+    "family": "Ruta",
+    "given": "Michele"
+   }
+  ],
+  "container-title": "Journal of International Economics",
+  "volume": "152",
+  "page": "104011",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jinteco.2024.104011",
+  "id": "freund2024"
+ },
+ {
+  "id": "gao-2025",
+  "type": "report",
+  "title": "Semiconductors: Information on Projects Funded to Strengthen U.S. Supply Chain",
+  "author": [
+   {
+    "literal": "U.S. Government Accountability Office"
+   }
+  ],
+  "number": "GAO-26-107882",
+  "publisher": "GAO",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     12,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.gao.gov/products/gao-26-107882"
+ },
+ {
+  "id": "gao-2026",
+  "type": "report",
+  "title": "Semiconductors: Commerce Needs Plan to Meet CHIPS for America R&D Requirements",
+  "author": [
+   {
+    "literal": "U.S. Government Accountability Office"
+   }
+  ],
+  "number": "GAO-26-109121",
+  "publisher": "GAO",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     6
+    ]
+   ]
+  },
+  "URL": "https://www.gao.gov/products/gao-26-109121"
+ },
+ {
+  "id": "gates2020",
+  "type": "book",
+  "title": "Exercise of Power: American Failures, Successes, and a New Path Forward in the Post-Cold War World",
+  "author": [
+   {
+    "family": "Gates",
+    "given": "Robert M."
+   }
+  ],
+  "publisher": "Alfred A. Knopf",
+  "publisher-place": "New York",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "title-short": "Exercise of Power"
+ },
+ {
+  "type": "article-journal",
+  "title": "Diverse paths of upgrading in high-tech manufacturing: Costa Rica in the electronics and medical devices global value chains",
+  "author": [
+   {
+    "family": "Gereffi",
+    "given": "Gary"
+   },
+   {
+    "family": "Frederick",
+    "given": "Stacey"
+   },
+   {
+    "family": "Bamber",
+    "given": "Penny"
+   }
+  ],
+  "container-title": "Transnational Corporations",
+  "volume": "26",
+  "issue": "1",
+  "page": "1-29",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "DOI": "10.18356/86211a29-en",
+  "id": "gereffi2019",
+  "title-short": "Diverse paths of upgrading in high-tech manufacturing"
+ },
+ {
+  "type": "article-journal",
+  "title": "Trade policies, firm strategies, and adaptive reconfigurations of global value chains",
+  "author": [
+   {
+    "family": "Gereffi",
+    "given": "Gary"
+   },
+   {
+    "family": "Lim",
+    "given": "Hyun-Chin"
+   },
+   {
+    "family": "Lee",
+    "given": "Joonkoo"
+   }
+  ],
+  "container-title": "Journal of International Business Policy",
+  "volume": "4",
+  "issue": "4",
+  "page": "506-522",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "DOI": "10.1057/s42214-021-00102-z",
+  "id": "gereffi2021"
+ },
+ {
+  "id": "ggpc-gf3-release",
+  "type": "webpage",
+  "title": "Press Release: GF3 Report",
+  "author": [
+   {
+    "literal": "Gates Global Policy Center"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     3,
+     10
+    ]
+   ]
+  },
+  "URL": "https://www.gatesglobalpolicy.org/press-release-gates-third-recommendations-report-for-rebuilding-our-national-security-and-competitiveness-toolkit"
+ },
+ {
+  "id": "ggpc-gf3-volume",
+  "type": "report",
+  "title": "Sanctions and the Symphony of Power: Revitalizing American Economic Statecraft",
+  "author": [
+   {
+    "literal": "Gates Global Policy Center and William & Mary Global Research Institute"
+   }
+  ],
+  "genre": "Gates Forum 3 research volume",
+  "publisher": "Global Research Institute, William & Mary",
+  "publisher-place": "Williamsburg, VA",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.wm.edu/offices/global-research/about/research-portfolio/current-cohorts/rmg-american-statecraft/gates-forums/gates-forum-3/gf3-full-research-volume.pdf",
+  "title-short": "Sanctions and the Symphony of Power"
+ },
+ {
+  "id": "ggpc-policymakers",
+  "type": "webpage",
+  "title": "Informing Policymakers",
+  "author": [
+   {
+    "literal": "Gates Global Policy Center"
+   }
+  ],
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     30
+    ]
+   ]
+  },
+  "URL": "https://www.gatesglobalpolicy.org/informing-policymakers"
+ },
+ {
+  "id": "ggpc-statecraft",
+  "type": "webpage",
+  "title": "Robert M. Gates Initiative in American Statecraft",
+  "author": [
+   {
+    "literal": "Gates Global Policy Center"
+   }
+  ],
+  "accessed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     30
+    ]
+   ]
+  },
+  "URL": "https://www.gatesglobalpolicy.org/statecraft-initiative"
+ },
+ {
+  "type": "article-journal",
+  "title": "Why China Has Not Caught Up Yet: Military-Technological Superiority and the Limits of Imitation, Reverse Engineering, and Cyber Espionage",
+  "author": [
+   {
+    "family": "Gilli",
+    "given": "Andrea"
+   },
+   {
+    "family": "Gilli",
+    "given": "Mauro"
+   }
+  ],
+  "container-title": "International Security",
+  "volume": "43",
+  "issue": "3",
+  "page": "141-189",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "DOI": "10.1162/isec_a_00337",
+  "id": "gilli2019",
+  "title-short": "Why China Has Not Caught Up Yet"
+ },
+ {
+  "type": "article-journal",
+  "title": "China's emerging role in the global semiconductor value chain",
+  "author": [
+   {
+    "family": "Grimes",
+    "given": "Seamus"
+   },
+   {
+    "family": "Du",
+    "given": "Debin"
+   }
+  ],
+  "container-title": "Telecommunications Policy",
+  "volume": "46",
+  "issue": "2",
+  "page": "101959",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.telpol.2020.101959",
+  "id": "grimes2022"
+ },
+ {
+  "type": "article-journal",
+  "title": "Roll Out the Red Carpet and They Will Come: Investment Promotion and FDI Inflows",
+  "author": [
+   {
+    "family": "Harding",
+    "given": "Torfinn"
+   },
+   {
+    "family": "Javorcik",
+    "given": "Beata S."
+   }
+  ],
+  "container-title": "The Economic Journal",
+  "volume": "121",
+  "issue": "557",
+  "page": "1445-1476",
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "DOI": "10.1111/j.1468-0297.2011.02454.x",
+  "id": "harding2011",
+  "title-short": "Roll Out the Red Carpet and They Will Come"
+ },
+ {
+  "type": "article-journal",
+  "title": "China’s digital expansion in the Global South: Systematic literature review and future research agenda",
+  "author": [
+   {
+    "family": "Heeks",
+    "given": "Richard"
+   },
+   {
+    "family": "Ospina",
+    "given": "Angelica V."
+   },
+   {
+    "family": "Foster",
+    "given": "Christopher"
+   },
+   {
+    "family": "Gao",
+    "given": "Ping"
+   },
+   {
+    "family": "Han",
+    "given": "Xia"
+   },
+   {
+    "family": "Jepson",
+    "given": "Nicholas"
+   },
+   {
+    "family": "Schindler",
+    "given": "Seth"
+   },
+   {
+    "family": "Zhou",
+    "given": "Qingna"
+   }
+  ],
+  "container-title": "The Information Society",
+  "volume": "40",
+  "issue": "2",
+  "page": "69-95",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1080/01972243.2024.2315875",
+  "id": "heeks2024",
+  "title-short": "China’s digital expansion in the Global South"
+ },
+ {
+  "type": "article-journal",
+  "title": "China's overseas lending",
+  "author": [
+   {
+    "family": "Horn",
+    "given": "Sebastian"
+   },
+   {
+    "family": "Reinhart",
+    "given": "Carmen M."
+   },
+   {
+    "family": "Trebesch",
+    "given": "Christoph"
+   }
+  ],
+  "container-title": "Journal of International Economics",
+  "volume": "133",
+  "page": "103539",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "DOI": "10.1016/j.jinteco.2021.103539",
+  "id": "horn2021"
+ },
+ {
+  "id": "iea-2026",
+  "type": "report",
+  "title": "Global Critical Minerals Outlook 2026",
+  "author": [
+   {
+    "literal": "International Energy Agency"
+   }
+  ],
+  "publisher": "IEA",
+  "publisher-place": "Paris",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://www.iea.org/reports/global-critical-minerals-outlook-2026"
+ },
+ {
+  "type": "article-journal",
+  "title": "Does Foreign Direct Investment Increase the Productivity of Domestic Firms? In Search of Spillovers Through Backward Linkages",
+  "author": [
+   {
+    "family": "Javorcik",
+    "given": "Beata Smarzynska"
+   }
+  ],
+  "container-title": "American Economic Review",
+  "volume": "94",
+  "issue": "3",
+  "page": "605-627",
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "DOI": "10.1257/0002828041464605",
+  "id": "javorcik2004",
+  "title-short": "Does Foreign Direct Investment Increase the Productivity of Domestic Firms?"
+ },
+ {
+  "type": "article-journal",
+  "title": "Latin America and China—a new dependency?",
+  "author": [
+   {
+    "family": "Jenkins",
+    "given": "Rhys"
+   }
+  ],
+  "container-title": "Third World Quarterly",
+  "volume": "33",
+  "issue": "7",
+  "page": "1337-1358",
+  "issued": {
+   "date-parts": [
+    [
+     2012
+    ]
+   ]
+  },
+  "DOI": "10.1080/01436597.2012.691834",
+  "id": "jenkins2012"
+ },
+ {
+  "type": "article-journal",
+  "title": "The New Economics of Industrial Policy",
+  "author": [
+   {
+    "family": "Juhász",
+    "given": "Réka"
+   },
+   {
+    "family": "Lane",
+    "given": "Nathan"
+   },
+   {
+    "family": "Rodrik",
+    "given": "Dani"
+   }
+  ],
+  "container-title": "Annual Review of Economics",
+  "volume": "16",
+  "issue": "1",
+  "page": "213-242",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1146/annurev-economics-081023-024638",
+  "id": "juhasz2024"
+ },
+ {
+  "type": "article-journal",
+  "title": "The Race for Critical Minerals in an Era of Geopolitical Realignments",
+  "author": [
+   {
+    "family": "Kalantzakos",
+    "given": "Sophia"
+   }
+  ],
+  "container-title": "The International Spectator",
+  "volume": "55",
+  "issue": "3",
+  "page": "1-16",
+  "issued": {
+   "date-parts": [
+    [
+     2020
+    ]
+   ]
+  },
+  "DOI": "10.1080/03932729.2020.1786926",
+  "id": "kalantzakos2020"
+ },
+ {
+  "type": "article-journal",
+  "title": "The innovation imperative: technology and US–China rivalry in the twenty-first century",
+  "author": [
+   {
+    "family": "Kennedy",
+    "given": "Andrew B."
+   },
+   {
+    "family": "Lim",
+    "given": "Darren J."
+   }
+  ],
+  "container-title": "International Affairs",
+  "volume": "94",
+  "issue": "3",
+  "page": "553-572",
+  "issued": {
+   "date-parts": [
+    [
+     2018
+    ]
+   ]
+  },
+  "DOI": "10.1093/ia/iiy044",
+  "id": "kennedy2018",
+  "title-short": "The innovation imperative"
+ },
+ {
+  "type": "article-journal",
+  "title": "The rise of techno-geopolitical uncertainty: Implications of the United States CHIPS and Science Act",
+  "author": [
+   {
+    "family": "Luo",
+    "given": "Yadong"
+   },
+   {
+    "family": "Van Assche",
+    "given": "Ari"
+   }
+  ],
+  "container-title": "Journal of International Business Studies",
+  "volume": "54",
+  "issue": "8",
+  "page": "1423-1440",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.1057/s41267-023-00620-3",
+  "id": "luo2023",
+  "title-short": "The rise of techno-geopolitical uncertainty"
+ },
+ {
+  "type": "article-journal",
+  "title": "The made in China challenge to US structural power: industrial policy, intellectual property and multinational corporations",
+  "author": [
+   {
+    "family": "Malkin",
+    "given": "Anton"
+   }
+  ],
+  "container-title": "Review of International Political Economy",
+  "volume": "29",
+  "issue": "2",
+  "page": "538-570",
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "DOI": "10.1080/09692290.2020.1824930",
+  "id": "malkin2022",
+  "title-short": "The made in China challenge to US structural power"
+ },
+ {
+  "id": "mofcom-2026",
+  "type": "webpage",
+  "title": "China Implements Historic Zero Tariffs for All African Nations with Diplomatic Ties",
+  "author": [
+   {
+    "literal": "Xinhua"
+   }
+  ],
+  "container-title": "State Council of the People’s Republic of China",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     1
+    ]
+   ]
+  },
+  "URL": "https://english.www.gov.cn/policies/policywatch/202605/01/content_WS69f45e35c6d00ca5f9a0ac01.html"
+ },
+ {
+  "type": "article-journal",
+  "title": "The ‘new geopolitics’ of mineral supply chains: A window of opportunity for African countries",
+  "author": [
+   {
+    "family": "Müller",
+    "given": "Melanie"
+   }
+  ],
+  "container-title": "South African Journal of International Affairs",
+  "volume": "30",
+  "issue": "2",
+  "page": "177-203",
+  "issued": {
+   "date-parts": [
+    [
+     2023
+    ]
+   ]
+  },
+  "DOI": "10.1080/10220461.2023.2226108",
+  "id": "muller2023",
+  "title-short": "The ‘new geopolitics’ of mineral supply chains"
+ },
+ {
+  "id": "nsb-2026",
+  "type": "report",
+  "title": "Science and Engineering Indicators 2026: The State of U.S. Science and Engineering",
+  "author": [
+   {
+    "literal": "National Science Board"
+   }
+  ],
+  "number": "NSB-SEP-2026-1",
+  "publisher": "National Science Foundation",
+  "publisher-place": "Alexandria, VA",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     5,
+     4
+    ]
+   ]
+  },
+  "URL": "https://ncses.nsf.gov/pubs/nsbsep20261",
+  "title-short": "Science and Engineering Indicators 2026"
+ },
+ {
+  "id": "oecd-cr-2026",
+  "type": "report",
+  "title": "Promoting the Development of the Semiconductor Ecosystem in Costa Rica",
+  "author": [
+   {
+    "literal": "OECD"
+   }
+  ],
+  "publisher": "OECD Publishing",
+  "publisher-place": "Paris",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1787/35fe6797-en"
+ },
+ {
+  "id": "oecd-mx-2026",
+  "type": "report",
+  "title": "Promoting the Development of the Semiconductor Ecosystem in Mexico",
+  "author": [
+   {
+    "literal": "OECD"
+   }
+  ],
+  "publisher": "OECD Publishing",
+  "publisher-place": "Paris",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "DOI": "10.1787/02c81dec-en"
+ },
+ {
+  "type": "article-journal",
+  "title": "Missing Links: Foreign Investment and Industrial Development in Costa Rica and Mexico",
+  "author": [
+   {
+    "family": "Paus",
+    "given": "Eva A."
+   },
+   {
+    "family": "Gallagher",
+    "given": "Kevin P."
+   }
+  ],
+  "container-title": "Studies in Comparative International Development",
+  "volume": "43",
+  "issue": "1",
+  "page": "53-80",
+  "issued": {
+   "date-parts": [
+    [
+     2008
+    ]
+   ]
+  },
+  "DOI": "10.1007/s12116-007-9016-2",
+  "id": "paus2008"
+ },
+ {
+  "id": "payne-2026",
+  "type": "report",
+  "title": "Risk Allocation and Traffic on the Rail Corridors Serving the Central African Copperbelt",
+  "author": [
+   {
+    "family": "Kamurai",
+    "given": "Clarkson"
+   },
+   {
+    "family": "Siaciti",
+    "given": "Nachinanga"
+   },
+   {
+    "family": "Bazilian",
+    "given": "Morgan"
+   }
+  ],
+  "genre": "Working paper",
+  "publisher": "Payne Institute for Public Policy, Colorado School of Mines",
+  "publisher-place": "Golden, CO",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ]
+  },
+  "URL": "https://payneinstitute.mines.edu/risk-allocation-and-traffic-on-the-rail-corridors-serving-the-central-african-copperbelt/"
+ },
+ {
+  "id": "piie-2025",
+  "type": "report",
+  "title": "Industrial Policy through the CHIPS and Science Act: A Preliminary Report",
+  "author": [
+   {
+    "family": "Hufbauer",
+    "given": "Gary Clyde"
+   },
+   {
+    "family": "Hogan",
+    "given": "Megan"
+   }
+  ],
+  "genre": "PIIE Briefing",
+  "number": "25-1",
+  "publisher": "Peterson Institute for International Economics",
+  "publisher-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     1
+    ]
+   ]
+  },
+  "URL": "https://www.piie.com/publications/piie-briefings/2025/industrial-policy-through-chips-and-science-act-preliminary-report",
+  "title-short": "Industrial Policy through the CHIPS and Science Act"
+ },
+ {
+  "id": "reuters-celac-2025",
+  "type": "article-newspaper",
+  "title": "China Offers Latin America and the Caribbean Billions in Bid to Rival US Influence",
+  "author": [
+   {
+    "family": "Baptista",
+    "given": "Eduardo"
+   },
+   {
+    "family": "Cash",
+    "given": "Joe"
+   },
+   {
+    "family": "Lee",
+    "given": "Liz"
+   }
+  ],
+  "container-title": "Reuters",
+  "issued": {
+   "date-parts": [
+    [
+     2025,
+     5,
+     13
+    ]
+   ]
+  },
+  "URL": "https://www.reuters.com/world/china-latin-america-trade-exceeded-500-billion-2024-2025-05-13/"
+ },
+ {
+  "type": "article-journal",
+  "title": "Toward a Geoeconomic Order in International Trade and Investment",
+  "author": [
+   {
+    "family": "Roberts",
+    "given": "Anthea"
+   },
+   {
+    "family": "Choer Moraes",
+    "given": "Henrique"
+   },
+   {
+    "family": "Ferguson",
+    "given": "Victor"
+   }
+  ],
+  "container-title": "Journal of International Economic Law",
+  "volume": "22",
+  "issue": "4",
+  "page": "655-676",
+  "issued": {
+   "date-parts": [
+    [
+     2019
+    ]
+   ]
+  },
+  "DOI": "10.1093/jiel/jgz036",
+  "id": "roberts2019"
+ },
+ {
+  "type": "article-journal",
+  "title": "Costa Rica's Development Strategy based on Human Capital and Technology: How it got there, the impact of Intel, and lessons for other countries",
+  "author": [
+   {
+    "family": "Rodríguez-Clare",
+    "given": "Andrés"
+   }
+  ],
+  "container-title": "Journal of Human Development",
+  "volume": "2",
+  "issue": "2",
+  "page": "311-324",
+  "issued": {
+   "date-parts": [
+    [
+     2001
+    ]
+   ]
+  },
+  "DOI": "10.1080/14649880120067301",
+  "id": "rodriguezclare2001",
+  "title-short": "Costa Rica's Development Strategy based on Human Capital and Technology"
+ },
+ {
+  "id": "state-africa-2026",
+  "type": "speech",
+  "title": "America First in Africa",
+  "author": [
+   {
+    "family": "Checker",
+    "given": "Nick"
+   }
+  ],
+  "publisher": "U.S. Department of State, Bureau of African Affairs",
+  "event-place": "Washington, DC",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     19
+    ]
+   ]
+  },
+  "URL": "https://www.state.gov/releases/bureau-of-african-affairs/2026/03/america-first-in-africa"
+ },
+ {
+  "id": "state-costarica-2023",
+  "type": "webpage",
+  "title": "New Partnership with Costa Rica to Explore Semiconductor Supply Chain Opportunities",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     7,
+     14
+    ]
+   ]
+  },
+  "URL": "https://2021-2025.state.gov/new-partnership-with-costa-rica-to-explore-semiconductor-supply-chain-opportunities/"
+ },
+ {
+  "id": "state-mexico-2024",
+  "type": "webpage",
+  "title": "New Partnership with Mexico to Explore Semiconductor Supply Chain Opportunities",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     3,
+     28
+    ]
+   ]
+  },
+  "URL": "https://2021-2025.state.gov/new-partnership-with-mexico-to-explore-semiconductor-supply-chain-opportunities/"
+ },
+ {
+  "id": "state-panama-2023",
+  "type": "webpage",
+  "title": "New Partnership with Panama to Explore Semiconductor Supply-Chain Opportunities",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2023,
+     7,
+     20
+    ]
+   ]
+  },
+  "URL": "https://2021-2025.state.gov/new-partnership-with-panama-to-explore-semiconductor-supply-chain-opportunities/"
+ },
+ {
+  "id": "state-whsi-2024",
+  "type": "webpage",
+  "title": "U.S. Department of State and Inter-American Development Bank Collaborate on Semiconductor Initiative in the Western Hemisphere",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     7,
+     17
+    ]
+   ]
+  },
+  "URL": "https://2021-2025.state.gov/u-s-department-of-state-and-inter-american-development-bank-collaborate-on-semiconductor-initiative-in-the-western-hemisphere/"
+ },
+ {
+  "id": "stl-2026",
+  "type": "webpage",
+  "title": "A Major Leap Forward for Africa's Semiconductor Future",
+  "author": [
+   {
+    "literal": "Semiconductor Technologies Limited"
+   }
+  ],
+  "genre": "Company announcement",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     11
+    ]
+   ]
+  },
+  "URL": "https://www.linkedin.com/posts/semiconductor-technologies-limited_anitrac-stl-ustda-activity-7526264875195752448-NYFh"
+ },
+ {
+  "id": "treasury-coins-2026",
+  "type": "legislation",
+  "title": "Outbound Investment Security Program Regulations",
+  "author": [
+   {
+    "literal": "U.S. Department of the Treasury"
+   }
+  ],
+  "container-title": "Federal Register",
+  "volume": "91",
+  "page": "67396",
+  "genre": "Proposed rule",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10,
+     26
+    ]
+   ]
+  },
+  "URL": "https://www.federalregister.gov/documents/2026/10/26/2026-21786/outbound-investment-security-program-regulations"
+ },
+ {
+  "id": "unctad-2026",
+  "type": "report",
+  "title": "World Investment Report 2026: International Investment in a Turbulent Era",
+  "author": [
+   {
+    "literal": "UNCTAD"
+   }
+  ],
+  "publisher": "United Nations",
+  "publisher-place": "Geneva",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://unctad.org/publication/world-investment-report-2026-international-investment-turbulent-era",
+  "number": "UNCTAD/WIR/2026",
+  "title-short": "World Investment Report 2026"
+ },
+ {
+  "type": "article-journal",
+  "title": "Chinese Economic Statecraft and U.S. Hegemony in Latin America: An Empirical Analysis, 2003–2014",
+  "author": [
+   {
+    "family": "Urdinez",
+    "given": "Francisco"
+   },
+   {
+    "family": "Mouron",
+    "given": "Fernando"
+   },
+   {
+    "family": "Schenoni",
+    "given": "Luis L."
+   },
+   {
+    "family": "de Oliveira",
+    "given": "Amâncio J."
+   }
+  ],
+  "container-title": "Latin American Politics and Society",
+  "volume": "58",
+  "issue": "4",
+  "page": "3-30",
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "DOI": "10.1111/laps.12000",
+  "id": "urdinez2016",
+  "title-short": "Chinese Economic Statecraft and U.S. Hegemony in Latin America"
+ },
+ {
+  "id": "ustda-2024",
+  "type": "webpage",
+  "title": "USTDA Partners with Kenya to Boost Semiconductor Manufacturing",
+  "author": [
+   {
+    "literal": "U.S. Trade and Development Agency"
+   }
+  ],
+  "genre": "Press release",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     24
+    ]
+   ]
+  },
+  "URL": "https://ustda.gov/ustda-partners-with-kenya-to-boost-semiconductor-manufacturing/"
+ },
+ {
+  "id": "ustr-2026",
+  "type": "webpage",
+  "title": "Ambassador Greer Issues Statement on the USMCA Joint Review",
+  "author": [
+   {
+    "literal": "Office of the United States Trade Representative"
+   }
+  ],
+  "genre": "Press release",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     7,
+     1
+    ]
+   ]
+  },
+  "URL": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review"
+ },
+ {
+  "type": "article-journal",
+  "title": "Developmental State or Economic Statecraft? Where, Why and How the Difference Matters",
+  "author": [
+   {
+    "family": "Weiss",
+    "given": "Linda"
+   },
+   {
+    "family": "Thurbon",
+    "given": "Elizabeth"
+   }
+  ],
+  "container-title": "New Political Economy",
+  "volume": "26",
+  "issue": "3",
+  "page": "472-489",
+  "issued": {
+   "date-parts": [
+    [
+     2021
+    ]
+   ]
+  },
+  "DOI": "10.1080/13563467.2020.1766431",
+  "id": "weiss2021",
+  "title-short": "Developmental State or Economic Statecraft?"
+ },
+ {
+  "type": "article-journal",
+  "title": "Huawei or the US way? Why Brazil and South Africa did not securitize 5G",
+  "author": [
+   {
+    "family": "Westhuizen",
+    "given": "Janis van der"
+   }
+  ],
+  "container-title": "Revista Brasileira de Política Internacional",
+  "volume": "67",
+  "issue": "2",
+  "issued": {
+   "date-parts": [
+    [
+     2024
+    ]
+   ]
+  },
+  "DOI": "10.1590/0034-7329202400216",
+  "id": "westhuizen2024",
+  "page": "e016",
+  "title-short": "Huawei or the US way?"
+ },
+ {
+  "id": "wh-kenya-2024",
+  "type": "webpage",
+  "title": "Joint Statement by President Biden and President William Ruto of Kenya",
+  "author": [
+   {
+    "literal": "The White House"
+   }
+  ],
+  "container-title": "The American Presidency Project",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     5,
+     23
+    ]
+   ]
+  },
+  "URL": "https://www.presidency.ucsb.edu/documents/joint-statement-president-biden-and-president-william-ruto-kenya"
+ }
+]

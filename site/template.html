@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title$: $shorttitle$</title>
+<meta name="description" content="$description$">
+<meta name="color-scheme" content="light dark">
+<!-- A discussion draft: reachable by link, kept out of search results. Remove this line to allow indexing. -->
+<meta name="robots" content="noindex">
+<meta property="og:type" content="article">
+<meta property="og:title" content="$title$: $shorttitle$">
+<meta property="og:description" content="$description$">
+<meta property="og:url" content="$site_url$">
+<link rel="canonical" href="$site_url$">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f3a5f'/%3E%3Cpath d='M8 22V10h4.2l3.8 7 3.8-7H24v12h-3v-7.2L17.2 22h-2.4L11 14.8V22z' fill='%23fff'/%3E%3C/svg%3E">
+<script>
+// Apply the reader's theme before the page paints, so there is no flash.
+// Adding ?theme=light or ?theme=dark to the address sets it for one visit.
+(function () {
+  try {
+    var asked = new URLSearchParams(location.search).get("theme");
+    var saved = asked || localStorage.getItem("theme");
+    if (saved === "light" || saved === "dark") document.documentElement.dataset.theme = saved;
+  } catch (e) {}
+})();
+</script>
+<link rel="stylesheet" href="assets/style.css?v=$asset_version$">
+</head>
+<body class="page-$pageclass$">
+<a class="skip-link" href="#main">Skip to the paper</a>
+<div class="progress" aria-hidden="true"><div class="progress-bar" id="progress-bar"></div></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="./" aria-label="Technology Policy as Statecraft, home">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text">Technology Policy as Statecraft</span>
+    </a>
+    <nav class="topnav" aria-label="Site">
+      <a href="./"$if(is_paper)$ aria-current="page"$endif$>Paper</a>
+      <a href="sources.html"$if(is_sources)$ aria-current="page"$endif$>Sources</a>
+      <a class="btn btn-small" href="$pdf_file$" download>PDF</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch between light and dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7"/></g></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.2A8.2 8.2 0 0 1 9.8 4a8.2 8.2 0 1 0 10.2 10.2z" fill="currentColor"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">$status$ <span aria-hidden="true">·</span> $date$</p>
+    <h1 class="title">$title$</h1>
+    <p class="subtitle">$subtitle$</p>
+$if(preparedfor)$
+    <p class="preparedfor">$preparedfor$</p>
+$endif$
+$if(is_paper)$
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="$pdf_file$" download>
+        <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 3v11m0 0-4.2-4.2M12 14l4.2-4.2M4.5 17.5v2a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Download the PDF
+      </a>
+      <a class="btn" href="#executive-summary">Read the key judgments</a>
+      <a class="btn" href="sources.html">Sources and checks</a>
+    </div>
+    <dl class="facts">
+      <div><dt>Reading time</dt><dd>$reading_time$ minutes</dd></div>
+      <div><dt>Sources cited</dt><dd>$source_count$</dd></div>
+      <div><dt>Peer-reviewed</dt><dd>$peer_count$</dd></div>
+      <div><dt>Information as of</dt><dd>$date$</dd></div>
+    </dl>
+$endif$
+    <p class="disclaimer">$disclaimer$</p>
+  </div>
+</div>
+
+<div class="layout">
+  <aside class="sidebar" aria-label="Contents">
+    <details class="toc-box" id="toc-box" open>
+      <summary>Contents</summary>
+      <nav id="toc" class="toc">
+$table-of-contents$
+      </nav>
+    </details>
+  </aside>
+
+  <main id="main" class="paper">
+$body$
+  </main>
+</div>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <p>$disclaimer$</p>
+    <p>The paper, its bibliography, the source log and the code that draws the charts are in the <a href="$repo_url$">project repository</a>. This page and the PDF are built from one text file, so they say the same thing. Built $build_date$.</p>
+    <p>This site sets no cookies and loads nothing from other servers.</p>
+  </div>
+</footer>
+
+<a class="to-top" id="to-top" href="#" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 19V6m0 0-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</a>
+<div class="note-pop" id="note-pop" role="tooltip" hidden></div>
+<script src="assets/site.js?v=$asset_version$" defer></script>
+</body>
+</html>

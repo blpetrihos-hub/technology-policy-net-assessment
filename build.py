@@ -1,0 +1,244 @@
+"""Build the white paper PDF and the website from one source file.
+
+    python build.py          # build both
+    python build.py pdf      # only the PDF
+    python build.py site     # only the website
+
+Inputs
+    paper/paper.md                  the paper (the single source of truth)
+    paper/references.json           bibliography (built by sources/build_bibliography.py)
+    paper/preamble.tex, filters.lua page design and pandoc filter
+    figures/*.png, *.svg            charts (built by figures/make_figures.py)
+    site/template.html, style.css, site.js
+    sources/source_log.md           source log (built by sources/make_source_log.py)
+
+Outputs
+    GIAS_Technology_Policy_Net_Assessment.pdf   (workspace root, copied into docs/)
+    docs/                                        the GitHub Pages site
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+PAPER = ROOT / "paper" / "paper.md"
+REFS = ROOT / "paper" / "references.json"
+CSL = ROOT / "paper" / "chicago-shortened-notes-bibliography.csl"
+FILTER = ROOT / "paper" / "filters.lua"
+PREAMBLE = ROOT / "paper" / "preamble.tex"
+SITE = ROOT / "site"
+DOCS = ROOT / "docs"
+BUILD = ROOT / "build"
+SOURCE_LOG = ROOT / "sources" / "source_log.md"
+
+PDF_NAME = "GIAS_Technology_Policy_Net_Assessment.pdf"
+REPO_URL = "https://github.com/blpetrihos-hub/technology-policy-net-assessment"
+SITE_URL = "https://blpetrihos-hub.github.io/technology-policy-net-assessment/"
+SHORT_TITLE = "A Net Assessment of the United States and China, 2000–2026"
+DESCRIPTION = (
+    "A net assessment of US and Chinese technology policy since 2000, covering the CHIPS and "
+    "Science Act, its international fund, foreign direct investment, and the balance in Africa "
+    "and Latin America. Discussion draft."
+)
+
+MIKTEX = Path(os.environ.get("LOCALAPPDATA", "")) / "Programs" / "MiKTeX" / "miktex" / "bin" / "x64"
+
+
+def find_pandoc() -> str:
+    bundled = ROOT / ".venv" / "Lib" / "site-packages" / "pypandoc" / "files" / "pandoc.exe"
+    if bundled.exists():
+        return str(bundled)
+    found = shutil.which("pandoc")
+    if not found:
+        sys.exit("pandoc not found. Install it, or run: pip install pypandoc_binary")
+    return found
+
+
+def run(cmd: list[str]) -> None:
+    env = dict(os.environ)
+    if MIKTEX.exists():
+        env["PATH"] = str(MIKTEX) + os.pathsep + env["PATH"]
+    result = subprocess.run(cmd, cwd=ROOT, env=env, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    if result.stdout.strip():
+        print(result.stdout.strip())
+    if result.stderr.strip():
+        print(result.stderr.strip())
+    if result.returncode != 0:
+        sys.exit(f"Command failed ({result.returncode}): {' '.join(cmd[:3])} ...")
+
+
+def common_args() -> list[str]:
+    return [
+        "--from", "markdown+smart",
+        "--citeproc",
+        "--bibliography", str(REFS),
+        "--csl", str(CSL),
+        "--lua-filter", str(FILTER),
+        "--metadata", "link-citations=true",
+        "--resource-path", str(ROOT),
+    ]
+
+
+def build_pdf() -> Path:
+    out = ROOT / PDF_NAME
+    cmd = [
+        find_pandoc(), str(PAPER), "-o", str(out),
+        *common_args(),
+        "--pdf-engine", "xelatex",
+        "--number-sections",
+        "--toc", "--toc-depth=1",
+        "-H", str(PREAMBLE),
+        "-V", "documentclass=article",
+        "-V", "fontsize=11pt",
+        "-V", "papersize=letter",
+        "-V", "geometry:margin=1in",
+        "-V", "geometry:footskip=0.5in",
+        "-V", "mainfont=Palatino Linotype",
+        "-V", "sansfont=Segoe UI",
+        "-V", "monofont=Consolas",
+        "-V", "colorlinks=true",
+        "-V", "linkcolor=navy",
+        "-V", "urlcolor=navy",
+        "-V", "citecolor=navy",
+        "-V", "toccolor=ink",
+    ]
+    run(cmd)
+    print(f"PDF  -> {out.relative_to(ROOT)}  ({out.stat().st_size / 1024:.0f} KB)")
+    return out
+
+
+def paper_stats() -> dict[str, str]:
+    text = PAPER.read_text(encoding="utf-8")
+    body = text.split("# References", 1)[0]
+    words = len(re.findall(r"[A-Za-z0-9][A-Za-z0-9’'\-]*", re.sub(r"\[@[^\]]+\]", "", body)))
+    cited = set(re.findall(r"@([A-Za-z0-9_\-]+)", text))
+    refs = {r["id"]: r for r in json.loads(REFS.read_text(encoding="utf-8"))}
+    scholarly = sum(1 for k in cited if refs.get(k, {}).get("type") in ("article-journal", "book"))
+    return {
+        "reading_time": str(round(words / 230)),
+        "source_count": str(len(cited & refs.keys())),
+        "peer_count": str(scholarly),
+    }
+
+
+def asset_version() -> str:
+    digest = hashlib.sha1()
+    for name in ("style.css", "site.js"):
+        digest.update((SITE / name).read_bytes())
+    return digest.hexdigest()[:8]
+
+
+def html_args(page: str, extra: dict[str, str]) -> list[str]:
+    variables = {
+        **({"shorttitle": SHORT_TITLE} if page == "paper" else {}),
+        "description": DESCRIPTION,
+        "site_url": SITE_URL,
+        "repo_url": REPO_URL,
+        "pdf_file": PDF_NAME,
+        "build_date": dt.date.today().strftime("%B %d, %Y").replace(" 0", " "),
+        "asset_version": asset_version(),
+        "pageclass": page,
+        f"is_{page}": "true",
+        **extra,
+    }
+    args = ["--to", "html5", "--template", str(SITE / "template.html"), "--section-divs", "--wrap=none"]
+    for key, value in variables.items():
+        args += ["-V", f"{key}={value}"]
+    return args
+
+
+def add_notes_heading(html: str) -> str:
+    """Give the footnote list a heading and an entry in the contents."""
+    if 'id="footnotes"' not in html:
+        return html
+    html = re.sub(
+        r'(<section id="footnotes"[^>]*>)\s*<hr\s*/?>',
+        r'\1\n<h1 id="notes-heading">Notes</h1>',
+        html,
+        count=1,
+    )
+    toc_start = html.find('<nav id="toc"')
+    toc_end = html.find("</nav>", toc_start)
+    last_ul = html.rfind("</ul>", toc_start, toc_end)
+    if last_ul != -1:
+        html = html[:last_ul] + '<li><a href="#footnotes">Notes</a></li>\n' + html[last_ul:]
+    return html
+
+
+def sources_meta() -> list[str]:
+    """Title-block fields for the sources page; date, status and disclaimer come from the paper."""
+    front = PAPER.read_text(encoding="utf-8").split("---", 2)[1]
+    out = [
+        "-V", "title=Sources and checks",
+        "-V", "pagetitle=Sources and checks",
+        "-V", "subtitle=Every source behind Technology Policy as Statecraft: what kind of source it is, how far it was checked, and where the paper relies on it.",
+        "-V", "shorttitle=Technology Policy as Statecraft",
+    ]
+    for key in ("date", "status", "disclaimer"):
+        match = re.search(rf'(?m)^{key}:\s*"(.*)"\s*$', front)
+        if match:
+            out += ["-V", f"{key}={match.group(1)}"]
+    return out
+
+
+def build_site(pdf: Path | None) -> None:
+    DOCS.mkdir(exist_ok=True)
+    (DOCS / "assets").mkdir(exist_ok=True)
+    (DOCS / "figures").mkdir(exist_ok=True)
+    (DOCS / ".nojekyll").write_text("", encoding="utf-8")
+    for name in ("style.css", "site.js"):
+        shutil.copy2(SITE / name, DOCS / "assets" / name)
+    for old in (DOCS / "figures").glob("*"):
+        old.unlink()
+    for svg in sorted((ROOT / "figures").glob("fig*.svg")):
+        shutil.copy2(svg, DOCS / "figures" / svg.name)
+    pdf = pdf or (ROOT / PDF_NAME)
+    if pdf.exists():
+        shutil.copy2(pdf, DOCS / PDF_NAME)
+
+    pandoc = find_pandoc()
+    index = DOCS / "index.html"
+    run([
+        pandoc, str(PAPER), "-o", str(index),
+        *common_args(),
+        *html_args("paper", paper_stats()),
+        "--number-sections", "--toc", "--toc-depth=2",
+    ])
+    index.write_text(add_notes_heading(index.read_text(encoding="utf-8")), encoding="utf-8")
+    print(f"Site -> {index.relative_to(ROOT)}")
+
+    if SOURCE_LOG.exists():
+        sources = DOCS / "sources.html"
+        run([
+            pandoc, str(SOURCE_LOG), "-o", str(sources),
+            "--from", "markdown+smart",
+            "--lua-filter", str(FILTER),
+            *html_args("sources", {}),
+            *sources_meta(),
+            "--toc", "--toc-depth=1",
+        ])
+        print(f"Site -> {sources.relative_to(ROOT)}")
+    else:
+        print("Note: sources/source_log.md not found; sources.html was not built.")
+
+
+def main() -> None:
+    target = sys.argv[1] if len(sys.argv) > 1 else "all"
+    BUILD.mkdir(exist_ok=True)
+    pdf = None
+    if target in ("all", "pdf"):
+        pdf = build_pdf()
+    if target in ("all", "site"):
+        build_site(pdf)
+
+
+if __name__ == "__main__":
+    main()
