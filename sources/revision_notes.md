@@ -1,4 +1,4 @@
-The draft went through three review passes after it was first published. Each note says what changed.
+﻿The draft went through three review passes after it was first published. Each note says what changed.
 
 **Pass 1: evidence (November 30, 2026).** Every number, date and quotation was compared again with the document it is cited to, and every description of a journal article with its abstract.
 
@@ -7,3 +7,13 @@ The draft went through three review passes after it was first published. Each no
 - *Narrowed to what the source says.* The quotation from the Center's third forum is attributed to Robert Gates's statement, where it appears. The three Latin American partnership announcements are quoted separately, since their wording differs, and the claim that all eight partnerships began with an OECD review was cut back to the three for which there is a record. The descriptions of Gilli and Gilli, Grimes and Du, Weiss and Thurbon, Brautigam, Borensztein and coauthors, Ding's book and the Peterson Institute report were reworded to match their abstracts or text.
 - *Updated.* China extended the suspension of its ban on gallium, germanium and antimony exports on November 24, 2026, to January 27, 2027. China's zero-tariff measure is described more exactly: 33 least developed countries were covered from December 2024, and 20 others receive a two-year preference. A sentence that put China's announcement after the lapse of the US program was wrong about the sequence and was rewritten with the dates.
 - *Checking levels.* Six scholarly sources that had been confirmed only as bibliographic records were checked against their abstracts or publisher's description. No cited source now rests on a record alone. A build check now stops publication if a section reference, citation key or figure or table number does not match.
+
+**Pass 2: argument and prose (November 30, 2026).** The paper was reread as its intended reader would read it, for whether the argument does what a net assessment promises and whether the conclusions can be used.
+
+- *Bottom line first.* The executive summary now states the overall judgment in its second paragraph, before the key judgments.
+- *Interaction made explicit.* The method section promised to judge each policy by the response it draws. The net assessment now has a paragraph on the three patterns of response in the record: controls draw controls, subsidies draw subsidies, and pressure on third countries draws hedging.
+- *The case for the current approach.* A new paragraph sets out what the transactional method has achieved, so that the assessment weighs both sides of it.
+- *Indicators and dates.* Two tables were added from facts already in the paper: five indicators that would show the balance moving (Table 5), and the dates fixed in law or regulation that force a decision (Table 6). The option on a standing net assessment now connects to the Center's Statecraft Simulations Group.
+- *Summary and body agree.* Every figure in the executive summary now appears in the body with its source. China's refining shares were stated only in a chart and are now in the text.
+- *Plainer prose.* Abbreviations are spelled out where the body first uses them. Seven sentences of more than 40 words were split. One sentence credited "the research" with a point the cited studies do not make and was rewritten as the paper's own. One key judgment was reworded to match the more measured wording of the section it summarizes.
+- *Scope.* The limitations section now says that Southeast Asia and India, with four of the eight partnerships, are outside the paper's scope.
