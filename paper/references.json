@@ -537,7 +537,8 @@
     ]
    ]
   },
-  "URL": "https://www.congress.gov/crs-product/IF10149"
+  "URL": "https://www.congress.gov/crs-product/IF10149",
+  "title-short": "African Growth and Opportunity Act (AGOA), IF10149"
  },
  {
   "id": "crs-agoa-report-2026",
@@ -562,7 +563,8 @@
     ]
    ]
   },
-  "URL": "https://www.congress.gov/crs-product/R49187"
+  "URL": "https://www.congress.gov/crs-product/R49187",
+  "title-short": "African Growth and Opportunity Act (AGOA), R49187"
  },
  {
   "id": "crs-chips-faq",
@@ -2048,8 +2050,7 @@
     "given": "Megan"
    }
   ],
-  "genre": "PIIE Briefing",
-  "number": "25-1",
+  "genre": "PIIE Briefing 25-1",
   "publisher": "Peterson Institute for International Economics",
   "publisher-place": "Washington, DC",
   "issued": {

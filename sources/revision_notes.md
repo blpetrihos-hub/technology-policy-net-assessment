@@ -45,3 +45,16 @@ The draft went through six review passes after it was first published. Each note
 - *Terms explained.* "Obligated", "greenfield" and "Section 232" are explained where they first appear, and the options no longer use "offtake".
 - *A confusing pair of numbers.* One section gave UNCTAD's figure for investment in Latin America in 2025, up 14 percent, and another gave ECLAC's, up 1.7 percent, without saying that the two agencies measure differently. The second figure was removed.
 - *Moved.* The note on gaps in the research moved from the literature review to the limitations.
+
+**Pass 6: final finish.** The built PDF was read through page by page, and the PDF and the website were tested for readers who use a keyboard or a screen reader.
+
+- *Proofreading.* The Development Finance Corporation is now "the DFC" throughout. Two Congressional Research Service products by the same author have the same title, so a note that cited both appeared to cite one source twice; the notes now give each product's number. A briefing number that printed as "Nos. 25-1" now prints as "25-1". "One hundred" became "100" to match the other numbers.
+- *PDF bookmarks.* The bookmarks for the summary, the references and the appendix opened the wrong place: the summary's opened the title page, and the appendix's opened the page where the references begin. All twelve bookmarks now open their own heading. Every link inside the PDF was then followed: the links to sections land on the right page, and all 272 links from a note to the reference list land in the reference list.
+- *PDF properties.* The file now carries the subtitle as its subject, and a reader's title bar shows the paper's title in place of the file name.
+- *Charts.* Each of the four charts now has a text alternative that states its numbers, on the website and inside the PDF. Before, the website repeated the caption. The build now stops if a chart has none. The PDF is not otherwise tagged for screen readers. The website is the better version for them.
+- *Website headings.* Every section heading was a first-level heading, the same as the title. The title is now the only first-level heading, sections are second level and subsections third.
+- *Website contrast.* The small ochre labels ("Who acts", "Tradeoff", the section numbers) had a contrast of 4.1 to 1 against white, under the 4.5 to 1 standard. They are now darker. No text on either page falls below the standard in the light or the dark theme.
+- *Website keyboard use.* On a wide screen the "Contents" heading was a Tab stop that did nothing, and it is now skipped. Every link and button on both pages shows a visible outline when reached by keyboard, and the skip link moves to the paper.
+- *Tables.* Each table's scrolling region is now announced by its caption, or on the sources page by the heading above it, where it used to be "Table 1".
+- *Link preview.* The site now has a picture and summary for apps that show a preview when the link is pasted into a message. The sources page gave the paper's address as its own, which is corrected.
+- *Widths.* Both pages were checked at 1440, 1024, 820, 390 and 320 pixels. Nothing runs off the side.

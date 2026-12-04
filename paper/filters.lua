@@ -2,8 +2,10 @@
 --   PDF:     builds the title block from the metadata; draws the key-judgments
 --            box; sets run-in leads and the "Who acts / Tradeoff" labels;
 --            keeps each policy option from starting at the foot of a page;
---            sets each table as a float so that it is never split across pages.
---   Website: swaps PNG charts for their SVG versions and wraps tables so they
+--            sets each table as a float so that it is never split across pages;
+--            attaches each chart's text alternative; fills in the document subject.
+--   Website: swaps PNG charts for their SVG versions (the text alternative written
+--            in the paper becomes the image's alt text) and wraps tables so they
 --            can scroll sideways on a phone.
 
 local is_latex = FORMAT:match("latex") ~= nil
@@ -42,6 +44,7 @@ function Meta(meta)
   }, "\n")
   meta["include-before"] = pandoc.MetaBlocks({ latex(block) })
   meta["title-meta"] = meta["title"]
+  meta["subject"] = meta["subtitle"] -- shown in the PDF's document properties
   meta["title"] = nil
   meta["subtitle"] = nil
   meta["date"] = nil
@@ -141,7 +144,19 @@ function Image(img)
   end
   if is_latex then
     img.attributes["width"] = "74%" -- full width on the website, a little smaller on paper
-    return img
+    -- Pandoc keeps the text alternative written in the paper (alt="...") as the image's
+    -- description. A chart without one carries its caption there, which the reader has already.
+    local alt = pandoc.utils.stringify(img.caption)
+    if alt == "" or alt:match("^Figure %d") then
+      return img
+    end
+    img.caption = {}
+    -- A screen reader reads this text in place of the chart.
+    return {
+      pandoc.RawInline("latex", "\\BeginAccSupp{method=pdfstringdef,unicode,Alt={" .. tex_escape(alt) .. "}}"),
+      img,
+      pandoc.RawInline("latex", "\\EndAccSupp{}"),
+    }
   end
   return nil
 end
@@ -176,7 +191,10 @@ local table_count = 0
 function Table(tbl)
   if is_html then
     table_count = table_count + 1
-    local label = "Table " .. table_count
+    -- The scrolling region is named after the table: its caption up to the first full stop.
+    -- A table without a caption is named after the heading above it (see Pandoc below).
+    local caption = pandoc.utils.stringify(tbl.caption.long)
+    local label = caption:match("^(Table %d+%.%s.-%.)") or "Table " .. table_count
     -- Label each cell with its column heading, so that on a phone the style
     -- sheet can stack a row's cells and still say what each one is.
     local heads = {}
@@ -200,4 +218,21 @@ function Table(tbl)
     return floating_table(tbl)
   end
   return nil
+end
+
+-- Website: a table with no caption takes the heading above it as its name.
+function Pandoc(doc)
+  if not is_html then
+    return nil
+  end
+  local heading = nil
+  for _, block in ipairs(doc.blocks) do
+    if block.t == "Header" then
+      heading = pandoc.utils.stringify(block.content)
+    elseif block.t == "Div" and block.classes:includes("table-wrap") and heading
+      and (block.attributes["aria-label"] or ""):match("^Table %d+$") then
+      block.attributes["aria-label"] = heading
+    end
+  end
+  return doc
 end

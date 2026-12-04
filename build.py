@@ -10,7 +10,7 @@ Inputs
     paper/references.json           bibliography (built by sources/build_bibliography.py)
     paper/preamble.tex, filters.lua page design and pandoc filter
     figures/*.png, *.svg            charts (built by figures/make_figures.py)
-    site/template.html, style.css, site.js
+    site/template.html, style.css, site.js, card.png (drawn by site/make_card.py)
     sources/source_log.md           source log (built by sources/make_source_log.py)
 
 Outputs
@@ -163,9 +163,13 @@ def check_paper() -> None:
         for n in sorted({int(n) for n in re.findall(rf"{label} (\d+)", prose)} - set(captions)):
             problems.append(f"the text mentions {label} {n}, which has no caption")
 
+    for line in re.findall(r"(?m)^!\[.*$", text):
+        if not re.search(r'alt="[^"]{40,}"', line):
+            problems.append(f"a chart has no text alternative (alt=\"...\"): {line[:60]}")
+
     if problems:
         sys.exit("paper/paper.md failed its checks:\n  - " + "\n  - ".join(problems))
-    print(f"Checks passed: {count} numbered sections, cross-references, citations, figure and table numbers")
+    print(f"Checks passed: {count} numbered sections, cross-references, citations, figure and table numbers, chart text")
 
 
 BROWSER_AGENT = (
@@ -287,6 +291,8 @@ def html_args(page: str, extra: dict[str, str]) -> list[str]:
         **({"shorttitle": SHORT_TITLE} if page == "paper" else {}),
         "description": DESCRIPTION,
         "site_url": SITE_URL,
+        "page_url": SITE_URL + ("" if page == "paper" else f"{page}.html"),
+        "card_url": SITE_URL + "assets/card.png",
         "repo_url": REPO_URL,
         "pdf_file": PDF_NAME,
         "build_date": dt.date.today().strftime("%B %d, %Y").replace(" 0", " "),
@@ -295,7 +301,9 @@ def html_args(page: str, extra: dict[str, str]) -> list[str]:
         f"is_{page}": "true",
         **extra,
     }
-    args = ["--to", "html5", "--template", str(SITE / "template.html"), "--section-divs", "--wrap=none"]
+    # The page title is the only h1, so the paper's sections become h2 and its subsections h3.
+    args = ["--to", "html5", "--template", str(SITE / "template.html"), "--section-divs", "--wrap=none",
+            "--shift-heading-level-by=1"]
     for key, value in variables.items():
         args += ["-V", f"{key}={value}"]
     return args
@@ -307,7 +315,7 @@ def add_notes_heading(html: str) -> str:
         return html
     html = re.sub(
         r'(<section id="footnotes"[^>]*>)\s*<hr\s*/?>',
-        r'\1\n<h1 id="notes-heading">Notes</h1>',
+        r'\1\n<h2 id="notes-heading">Notes</h2>',
         html,
         count=1,
     )
@@ -340,7 +348,7 @@ def build_site(pdf: Path | None) -> None:
     (DOCS / "assets").mkdir(exist_ok=True)
     (DOCS / "figures").mkdir(exist_ok=True)
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
-    for name in ("style.css", "site.js"):
+    for name in ("style.css", "site.js", "card.png"):  # card.png: the picture shown when the link is shared
         shutil.copy2(SITE / name, DOCS / "assets" / name)
     for old in (DOCS / "figures").glob("*"):
         old.unlink()
@@ -356,7 +364,7 @@ def build_site(pdf: Path | None) -> None:
         pandoc, str(PAPER), "-o", str(index),
         *common_args(),
         *html_args("paper", paper_stats()),
-        "--number-sections", "--toc", "--toc-depth=2",
+        "--number-sections", "--toc", "--toc-depth=3",
     ])
     index.write_text(add_notes_heading(index.read_text(encoding="utf-8")), encoding="utf-8")
     print(f"Site -> {index.relative_to(ROOT)}")
@@ -369,7 +377,7 @@ def build_site(pdf: Path | None) -> None:
             "--lua-filter", str(FILTER),
             *html_args("sources", {}),
             *sources_meta(),
-            "--toc", "--toc-depth=1",
+            "--toc", "--toc-depth=2",
         ])
         print(f"Site -> {sources.relative_to(ROOT)}")
     else:

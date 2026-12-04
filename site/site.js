@@ -21,7 +21,14 @@
   // ---- Contents: collapse on small screens ----
   var tocBox = document.getElementById("toc-box");
   var narrow = window.matchMedia("(max-width: 980px)");
-  function syncToc() { if (tocBox) tocBox.open = !narrow.matches; }
+  // On a wide screen the list is always open, so its heading is not a control and is
+  // taken out of the Tab order. On a narrow one it opens and closes the list.
+  function syncToc() {
+    if (!tocBox) return;
+    tocBox.open = !narrow.matches;
+    var s = tocBox.querySelector("summary");
+    if (s) s.tabIndex = narrow.matches ? 0 : -1;
+  }
   syncToc();
   if (narrow.addEventListener) narrow.addEventListener("change", syncToc);
   if (tocBox) {
@@ -70,7 +77,7 @@
     var line = 120;
     var current = null;
     for (var i = 0; i < targets.length; i++) {
-      var heading = targets[i].querySelector("h1, h2") || targets[i];
+      var heading = targets[i].querySelector("h2, h3") || targets[i];
       if (heading.getBoundingClientRect().top <= line) current = targets[i].id; else break;
     }
     if (current) setActive(current);

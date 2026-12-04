@@ -18,7 +18,7 @@ The paper is written once, in `paper/paper.md`. The PDF and the website are both
 | `paper/references.json` | The bibliography, in CSL JSON |
 | `paper/preamble.tex`, `paper/filters.lua` | Page design for the PDF and a small pandoc filter |
 | `figures/` | The four charts and the script that draws them from official data |
-| `site/` | The website's template, styles and script |
+| `site/` | The website's template, styles and script, and the picture shown when the link is shared |
 | `sources/` | The bibliography builder, the source log and the notes behind it |
 | `docs/` | The built website, served by GitHub Pages |
 | `build.py` | Builds the PDF and the website |
@@ -37,6 +37,7 @@ python -m venv .venv
 .venv\Scripts\python sources\build_bibliography.py
 .venv\Scripts\python figures\make_figures.py
 .venv\Scripts\python sources\make_source_log.py
+.venv\Scripts\python site\make_card.py
 .venv\Scripts\python build.py
 ```
 

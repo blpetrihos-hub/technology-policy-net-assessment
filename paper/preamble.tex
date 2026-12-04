@@ -16,6 +16,7 @@
 \usepackage[most]{tcolorbox}
 \usepackage{microtype}
 \usepackage{needspace}
+\usepackage{accsupp}
 
 \color{ink}
 \setlength{\parindent}{0pt}
@@ -43,7 +44,9 @@
 \titleformat{\subsection}{\sffamily\bfseries\normalsize\color{navy}}{\thesubsection}{0.6em}{}
 \titlespacing*{\section}{0pt}{1.6em plus 0.4em}{0.5em}
 \titlespacing*{\subsection}{0pt}{1.1em plus 0.3em}{0.2em}
-\preto\section{\keepwithnext{7\baselineskip}}
+% \phantomsection gives unnumbered headings (the summary, the references, the appendix) a place
+% for bookmarks and links to land. Numbered headings set their own.
+\preto\section{\keepwithnext{7\baselineskip}\phantomsection}
 \preto\subsection{\keepwithnext{5\baselineskip}}
 
 % Footer
@@ -117,3 +120,5 @@
 % they took about a tenth of the paper's length.
 \usepackage[para]{footmisc}
 \AtBeginDocument{\hypersetup{hyperfootnotes=false}}
+% A PDF reader shows the paper's title in its title bar, not the file name.
+\AtEndPreamble{\hypersetup{pdfdisplaydoctitle=true}}
