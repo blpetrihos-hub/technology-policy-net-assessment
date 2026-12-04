@@ -31,7 +31,7 @@ function Meta(meta)
   end
   local block = table.concat({
     "\\begin{titleblock}",
-    "{\\statusline{" .. get("status") .. " \\textbullet{} " .. get("date") .. "}}\\par",
+    "{\\statusline{" .. get("status") .. "}}\\par", -- the status alone: the paper carries no publication date
     "\\vspace{2.2em}",
     "{\\papertitle " .. get("title") .. "\\par}",
     "\\vspace{0.9em}",

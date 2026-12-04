@@ -58,7 +58,7 @@
 
 <div class="hero">
   <div class="hero-inner">
-    <p class="eyebrow">$status$ <span aria-hidden="true">·</span> $date$</p>
+    <p class="eyebrow">$status$</p>
     <h1 class="title">$title$</h1>
     <p class="subtitle">$subtitle$</p>
 $if(preparedfor)$
@@ -77,7 +77,6 @@ $if(is_paper)$
       <div><dt>Reading time</dt><dd>$reading_time$ minutes</dd></div>
       <div><dt>Sources cited</dt><dd>$source_count$</dd></div>
       <div><dt>Peer-reviewed</dt><dd>$peer_count$</dd></div>
-      <div><dt>Information as of</dt><dd>$date$</dd></div>
     </dl>
 $endif$
     <p class="disclaimer">$disclaimer$</p>
@@ -102,7 +101,7 @@ $body$
 <footer class="footer">
   <div class="footer-inner">
     <p>$disclaimer$</p>
-    <p>The paper, its bibliography, the source log and the code that draws the charts are in the <a href="$repo_url$">project repository</a>. This page and the PDF are built from one text file, so they say the same thing. Built $build_date$.</p>
+    <p>The paper, its bibliography, the source log and the code that draws the charts are in the <a href="$repo_url$">project repository</a>. This page and the PDF are built from one text file, so they say the same thing.</p>
     <p>This site sets no cookies and loads nothing from other servers.</p>
   </div>
 </footer>

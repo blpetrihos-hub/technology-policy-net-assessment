@@ -2,7 +2,6 @@
 title: "Technology Policy as Statecraft"
 subtitle: "A Net Assessment of the United States and China, 2000–2026, with a Focus on Foreign Direct Investment, the CHIPS and Science Act, Africa and Latin America"
 preparedfor: "Prepared for Eric Brown, Robert M. Gates Initiative in American Statecraft"
-date: "November 30, 2026"
 status: "Discussion draft"
 disclaimer: "This is an independent discussion draft. It has not been reviewed, published or endorsed by the Gates Global Policy Center or William & Mary."
 lang: en-US

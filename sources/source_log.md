@@ -96,7 +96,7 @@ Used for facts and figures: appropriations, awards, rules, investment and trade 
 | U.S. Department of State (2024). [U.S. Department of State and Inter-American Development Bank Collaborate on Semiconductor Initiative in the Western Hemisphere](https://2021-2025.state.gov/u-s-department-of-state-and-inter-american-development-bank-collaborate-on-semiconductor-initiative-in-the-western-hemisphere/). | Page read in full | Section 4 |
 | U.S. Department of State (2024). [Department of State and Arizona State University Announce New ITSI Initiative](https://2021-2025.state.gov/department-of-state-and-arizona-state-university-announce-new-itsi-initiative/). | Full text read | Section 4 |
 | U.S. Department of State (2026). [Outcomes of the Second Pax Silica Summit](https://www.state.gov/releases/office-of-the-spokesperson/2026/06/outcomes-of-the-second-pax-silica-summit). | Full text read | Section 3 |
-| U.S. Department of State (2026). [Pax Silica](https://www.state.gov/pax-silica). | Full text read. Undated page, read on December 4, 2026. It lists 25 signatories besides the United States | Sections 3, 4, 6, 7 |
+| U.S. Department of State (2026). [Pax Silica](https://www.state.gov/pax-silica). | Full text read. Undated page, read on the paper's cutoff date. It lists 25 signatories besides the United States | Sections 3, 4, 6, 7 |
 | U.S. Department of State (2026). [The Status of Balances of Projects and Activities Funded by the CHIPS for America, International Technology Security and Innovation (ITSI) Fund: 3rd Quarter FY 2026](https://www.state.gov/the-status-of-balances-of-projects-and-activities-funded-by-the-chips-for-america-international-technology-security-and-innovation-itsi-fund). | Full text read. Treasury data as of June 30, 2026. The totals in the paper are sums of the report's four fiscal-year tables: \$130.8 million obligated and \$75.2 million spent out of \$400 million. The figures cover both of the Fund's missions | Section 4 |
 | U.S. Department of State (2026). [Department of State Launches Pax Silica Fund](https://www.state.gov/releases/office-of-the-spokesperson/2026/03/department-of-state-launches-pax-silica-fund). | Full text read | Section 4 |
 | U.S. Department of State (2026). [Pax Silica Artificial Intelligence Assistance Project](https://www.grants.gov/search-results-detail/363596). DFOP0019193. | Relevant sections of the full text read. The notice attached to the Grants.gov record was read for its funding source, amount, purpose and priority countries. The record shows no award | Section 4 |
@@ -161,7 +161,7 @@ These were read while preparing the paper and are not cited in it.
 
 The draft went through six review passes after it was first published. Each note says what changed.
 
-**Pass 1: evidence (November 30, 2026).** Every number, date and quotation was compared again with the document it is cited to, and every description of a journal article with its abstract.
+**Pass 1: evidence.** Every number, date and quotation was compared again with the document it is cited to, and every description of a journal article with its abstract.
 
 - *Corrected.* The trade preference program lapsed for four months, not five. The Development Finance Corporation's ceiling rose to more than three times its former level, not three and a half. Micron's New York plant is delayed to the third quarter of 2030. AidData's count is 200 countries and territories. Aiyar and coauthors study more than 300,000 investments. The cross-references to other sections pointed one section too far, and each now links to the right one.
 - *Re-sourced.* China's credit line for Latin America is now cited to the text of President Xi's speech in place of a news article that could not be opened. The loan amounts for the Lobito railway are now attributed to the Payne Institute working paper, because the agency's release does not give them. The size of Kenya's feasibility grant is now attributed to trade press, because the agency's release does not give it. The 20 percent leading-edge goal now cites the GAO report that states it.
@@ -169,7 +169,7 @@ The draft went through six review passes after it was first published. Each note
 - *Updated.* China extended the suspension of its ban on gallium, germanium and antimony exports on November 24, 2026, to January 27, 2027. China's zero-tariff measure is described more exactly: 33 least developed countries were covered from December 2024, and 20 others receive a two-year preference. A sentence that put China's announcement after the lapse of the US program was wrong about the sequence and was rewritten with the dates.
 - *Checking levels.* Six scholarly sources that had been confirmed only as bibliographic records were checked against their abstracts or publisher's description. No cited source now rests on a record alone. A build check now stops publication if a section reference, citation key or figure or table number does not match.
 
-**Pass 2: argument and prose (November 30, 2026).** The paper was reread as its intended reader would read it, for whether the argument does what a net assessment promises and whether the conclusions can be used.
+**Pass 2: argument and prose.** The paper was reread as its intended reader would read it, for whether the argument does what a net assessment promises and whether the conclusions can be used.
 
 - *Bottom line first.* The executive summary now states the overall judgment in its second paragraph, before the key judgments.
 - *Interaction made explicit.* The method section promised to judge each policy by the response it draws. The net assessment now has a paragraph on the three patterns of response in the record: controls draw controls, subsidies draw subsidies, and pressure on third countries draws hedging.
@@ -179,7 +179,7 @@ The draft went through six review passes after it was first published. Each note
 - *Plainer prose.* Abbreviations are spelled out where the body first uses them. Seven sentences of more than 40 words were split. One sentence credited "the research" with a point the cited studies do not make and was rewritten as the paper's own. One key judgment was reworded to match the more measured wording of the section it summarizes.
 - *Scope.* The limitations section now says that Southeast Asia and India, with four of the eight partnerships, are outside the paper's scope.
 
-**Pass 3: presentation (November 30, 2026).** Every page of the PDF was looked at, and the website was checked at desktop, tablet and phone widths in its light and dark themes.
+**Pass 3: presentation.** Every page of the PDF was looked at, and the website was checked at desktop, tablet and phone widths in its light and dark themes.
 
 - *Tables in the PDF.* Two tables broke across pages. Tables now stay in one piece: if one does not fit where it is mentioned, the text carries on and the table opens the next page. Rows have slightly more space between them.
 - *Tables on a phone.* Tables used to scroll sideways on a narrow screen, which hid the right-hand columns and cut off the captions. Each row now becomes a small card with every value labeled by its column heading, on this page as well as in the paper.
@@ -194,7 +194,7 @@ The draft went through six review passes after it was first published. Each note
 - *Judgments that changed.* The bottom line and the second key judgment were rewritten. The judgment on Africa no longer says that a US offer is missing; it says that the WIOCC investment shows what one looks like and that it is a single deal. In Table 4 the entry for finance changed from capacity "not yet directed" to capacity "starting to be used". The options on development finance and on minerals now name the deals they would build on.
 - *Checks on what pass 2 added.* The paragraph on how each side responds, the paragraph on what the current approach gets right, and Tables 5 and 6 were compared with their sources. One entry was imprecise: Table 6 said that the fund's appropriations end when fiscal year 2027 ends. No new money is appropriated after that year, but money already appropriated can be used until 2031. The entry was corrected and two dates were added.
 - *Links.* All 98 cited references were requested and all opened. Sixteen open only in a browser, because the publisher or agency refuses automated requests. The test can be repeated with `python build.py links`.
-- *Cutoff and sources.* The paper now reflects information available on December 4, 2026. Twelve official sources were added, which brings the number cited to 98.
+- *Cutoff and sources.* The cutoff moved forward to the day of this pass, and the two sentences in the paper that state it were changed. Twelve official sources were added, which brings the number cited to 98.
 
 **Pass 5: length and use.** The paper was cut to its length target and reread as its recipient would read it.
 

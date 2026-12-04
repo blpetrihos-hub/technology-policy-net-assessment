@@ -20,7 +20,6 @@ Outputs
 from __future__ import annotations
 
 import concurrent.futures
-import datetime as dt
 import hashlib
 import json
 import os
@@ -265,6 +264,67 @@ def check_links() -> None:
         sys.exit("Reference links failed:\n  - " + "\n  - ".join(failed))
 
 
+A_DATE = r"(?:January|February|March|April|May|June|July|August|September|October|November|December) \d{1,2}, \d{4}"
+
+
+def paper_cutoff() -> str:
+    """The date the paper says its information runs to. It is stated twice, in section 1 and in the limitations."""
+    match = re.search(rf"information available on ({A_DATE})", PAPER.read_text(encoding="utf-8"))
+    return match.group(1) if match else ""
+
+
+def check_no_stamps() -> None:
+    """Stop the build if a publication date comes back.
+
+    The paper and the site carry no date of publication or of building. The one date that stays
+    is the cutoff for the paper's information, in the two sentences that state it. Dates of
+    events, and the dates on which undated web pages in the reference list were read, are content.
+    """
+    problems: list[str] = []
+    text = PAPER.read_text(encoding="utf-8")
+    if re.search(r"(?m)^date:", text.split("---", 2)[1]):
+        problems.append("paper/paper.md has a date in its front matter")
+    template = (SITE / "template.html").read_text(encoding="utf-8")
+    for variable in ("$date$", "$build_date$"):
+        if variable in template:
+            problems.append(f"site/template.html uses {variable}")
+    if re.search(r'get\("date"\)', FILTER.read_text(encoding="utf-8")):
+        problems.append("paper/filters.lua puts the date in the PDF's title block")
+    notes = ROOT / "sources" / "revision_notes.md"
+    if notes.exists():
+        for heading in re.findall(rf"(?m)^\*\*Pass \d+:[^*]*{A_DATE}[^*]*\*\*", notes.read_text(encoding="utf-8")):
+            problems.append(f"a revision note is dated: {heading}")
+
+    cutoff = paper_cutoff()
+    if not cutoff:
+        problems.append("the paper does not state the date its information runs to")
+    elif text.count(cutoff) != 2:
+        problems.append(f"the cutoff date {cutoff} appears {text.count(cutoff)} times in the paper, not in its two sentences only")
+    if cutoff and SOURCE_LOG.exists() and cutoff in SOURCE_LOG.read_text(encoding="utf-8"):
+        problems.append(f"the source log repeats the cutoff date {cutoff}")
+    if problems:
+        sys.exit("A date stamp has come back:\n  - " + "\n  - ".join(problems))
+
+
+def check_built_pages() -> None:
+    """After the site is built: no date above or below the paper, and the cutoff only where the paper states it."""
+    problems: list[str] = []
+    cutoff = paper_cutoff()
+    for name, expected in (("index.html", 2), ("sources.html", 0)):
+        page = DOCS / name
+        if not page.exists():
+            continue
+        html = page.read_text(encoding="utf-8")
+        frame = html.split('<main id="main"', 1)[0] + html.split("</main>", 1)[-1]  # head, top bar, title block, footer
+        for found in sorted(set(re.findall(A_DATE, frame))):
+            problems.append(f"docs/{name} shows {found} outside the paper's text")
+        if cutoff and html.count(cutoff) != expected:
+            problems.append(f"docs/{name} shows the cutoff date {html.count(cutoff)} times, expected {expected}")
+    if problems:
+        sys.exit("A date stamp has come back:\n  - " + "\n  - ".join(problems))
+    print("No date stamps: the cutoff date appears only in the paper's two sentences")
+
+
 def paper_stats() -> dict[str, str]:
     text = PAPER.read_text(encoding="utf-8")
     body = text.split("# References", 1)[0]
@@ -295,7 +355,6 @@ def html_args(page: str, extra: dict[str, str]) -> list[str]:
         "card_url": SITE_URL + "assets/card.png",
         "repo_url": REPO_URL,
         "pdf_file": PDF_NAME,
-        "build_date": dt.date.today().strftime("%B %d, %Y").replace(" 0", " "),
         "asset_version": asset_version(),
         "pageclass": page,
         f"is_{page}": "true",
@@ -328,7 +387,7 @@ def add_notes_heading(html: str) -> str:
 
 
 def sources_meta() -> list[str]:
-    """Title-block fields for the sources page; date, status and disclaimer come from the paper."""
+    """Title-block fields for the sources page; status and disclaimer come from the paper."""
     front = PAPER.read_text(encoding="utf-8").split("---", 2)[1]
     out = [
         "-V", "title=Sources and checks",
@@ -336,7 +395,7 @@ def sources_meta() -> list[str]:
         "-V", "subtitle=Every source behind Technology Policy as Statecraft: what kind of source it is, how far it was checked, and where the paper relies on it.",
         "-V", "shorttitle=Technology Policy as Statecraft",
     ]
-    for key in ("date", "status", "disclaimer"):
+    for key in ("status", "disclaimer"):
         match = re.search(rf'(?m)^{key}:\s*"(.*)"\s*$', front)
         if match:
             out += ["-V", f"{key}={match.group(1)}"]
@@ -388,6 +447,7 @@ def main() -> None:
     target = sys.argv[1] if len(sys.argv) > 1 else "all"
     BUILD.mkdir(exist_ok=True)
     check_paper()
+    check_no_stamps()
     if target == "links":
         check_links()
         return
@@ -396,6 +456,7 @@ def main() -> None:
         pdf = build_pdf()
     if target in ("all", "site"):
         build_site(pdf)
+        check_built_pages()
 
 
 if __name__ == "__main__":
