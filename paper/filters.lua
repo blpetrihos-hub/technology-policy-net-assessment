@@ -139,6 +139,10 @@ function Image(img)
     img.attributes["loading"] = "lazy"
     return img
   end
+  if is_latex then
+    img.attributes["width"] = "74%" -- full width on the website, a little smaller on paper
+    return img
+  end
   return nil
 end
 
@@ -155,7 +159,7 @@ local function floating_table(tbl)
   if not (colspec and caption and head and body) then
     return nil -- unexpected shape: leave pandoc's longtable as it is
   end
-  body = body:gsub("\\\\\n", "\\\\[0.28em]\n") -- a little air between rows
+  body = body:gsub("\\\\\n", "\\\\[0.2em]\n") -- a little air between rows
   return latex(table.concat({
     "\\begin{table}[!htbp]",
     "\\caption{" .. caption .. "}",

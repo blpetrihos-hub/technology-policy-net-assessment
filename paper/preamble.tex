@@ -19,20 +19,32 @@
 
 \color{ink}
 \setlength{\parindent}{0pt}
-\setlength{\parskip}{0.62em plus 0.1em minus 0.05em}
-\linespread{1.08}
+\setlength{\parskip}{0.56em plus 0.1em minus 0.05em}
+\linespread{1.03}
 \emergencystretch=2.5em
 \clubpenalty=10000
 \widowpenalty=10000
 \raggedbottom
+% Fill each page. On a ragged-bottom page LaTeX rates every short page as equally bad, so the
+% small bonus it gives to breaking before a heading decided the matter and pages ended at the
+% last heading, however much space was left. The bonus is removed here, and \keepwithnext
+% starts a new page only when fewer than the stated number of lines remain.
+\makeatletter
+\@secpenalty=\z@
+\newcommand{\keepwithnext}[1]{\par\begingroup\dimen@=#1\relax
+  \ifdim\pagegoal<\maxdimen
+    \dimen@ii=\pagegoal \advance\dimen@ii-\pagetotal
+    \ifdim\dimen@ii<\dimen@ \ifdim\dimen@ii>\z@ \break \fi\fi
+  \fi\endgroup}
+\makeatother
 
 % Headings
 \titleformat{\section}{\sffamily\bfseries\Large\color{navy}}{\thesection}{0.6em}{}
 \titleformat{\subsection}{\sffamily\bfseries\normalsize\color{navy}}{\thesubsection}{0.6em}{}
 \titlespacing*{\section}{0pt}{1.6em plus 0.4em}{0.5em}
 \titlespacing*{\subsection}{0pt}{1.1em plus 0.3em}{0.2em}
-\preto\section{\needspace{6\baselineskip}}
-\preto\subsection{\needspace{4\baselineskip}}
+\preto\section{\keepwithnext{7\baselineskip}}
+\preto\subsection{\keepwithnext{5\baselineskip}}
 
 % Footer
 \pagestyle{fancy}
@@ -67,13 +79,13 @@
 % Run-in leads, and the policy options with their "Who acts" and "Tradeoff" lines
 \newcommand{\runinlead}[1]{{\sffamily\bfseries\small\color{navy}#1}}
 \newcommand{\optionlabel}[1]{{\sffamily\bfseries\footnotesize\color{ochre}\MakeUppercase{#1}}\hspace{0.5em}}
-\newenvironment{policyoption}{\needspace{9\baselineskip}\par\vspace{0.5em}}{\par\vspace{0.3em}}
+\newenvironment{policyoption}{\keepwithnext{6\baselineskip}\vspace{0.5em}}{\par\vspace{0.3em}}
 
 % Figures and tables
-\floatplacement{figure}{H}
+\floatplacement{figure}{!htbp}
 \captionsetup{labelformat=empty, font={small,sf}, labelfont=bf, justification=raggedright,
   singlelinecheck=false, skip=6pt}
-\newcommand{\tablefont}{\sffamily\footnotesize\renewcommand{\arraystretch}{1.25}}
+\newcommand{\tablefont}{\sffamily\footnotesize\renewcommand{\arraystretch}{1.18}}
 \AtBeginEnvironment{longtable}{\tablefont}
 % Tables float (see filters.lua). Let a float take most of a page before LaTeX gives it a page of its own.
 \usepackage{longtable,booktabs,array,calc}
@@ -90,14 +102,18 @@
 \setlength{\LTright}{0pt}
 
 % Reference list: set smaller than the text, since it is consulted and not read through
-\AtBeginEnvironment{CSLReferences}{\fontsize{9}{11.8}\selectfont\sloppy}
+\AtBeginEnvironment{CSLReferences}{\fontsize{8.8}{11.2}\selectfont\sloppy}
 \AtBeginDocument{%
   \renewenvironment{CSLReferences}[2]{\begin{list}{}{%
     \setlength{\leftmargin}{1.5em}\setlength{\itemindent}{-1.5em}%
-    \setlength{\parsep}{0pt}\setlength{\topsep}{0pt}\setlength{\itemsep}{0.42\baselineskip}}}{\end{list}}}
+    \setlength{\parsep}{0pt}\setlength{\topsep}{0pt}\setlength{\itemsep}{0.22\baselineskip}}}{\end{list}}}
 
 % Lists and notes
 \setlist{itemsep=0.25em, topsep=0.3em, leftmargin=1.6em}
 \renewcommand{\footnotesize}{\fontsize{8.6}{10.6}\selectfont}
 \setlength{\footnotesep}{0.9em}
 \interfootnotelinepenalty=10000
+% Notes on a page run together as one paragraph: they are short citations, and one to a line
+% they took about a tenth of the paper's length.
+\usepackage[para]{footmisc}
+\AtBeginDocument{\hypersetup{hyperfootnotes=false}}
