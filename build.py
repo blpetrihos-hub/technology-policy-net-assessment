@@ -3,6 +3,7 @@
     python build.py          # build both
     python build.py pdf      # only the PDF
     python build.py site     # only the website
+    python build.py links    # request every cited reference and report any that fail
 
 Inputs
     paper/paper.md                  the paper (the single source of truth)
@@ -18,6 +19,7 @@ Outputs
 """
 from __future__ import annotations
 
+import concurrent.futures
 import datetime as dt
 import hashlib
 import json
@@ -26,6 +28,9 @@ import re
 import shutil
 import subprocess
 import sys
+import urllib.error
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -163,6 +168,99 @@ def check_paper() -> None:
     print(f"Checks passed: {count} numbered sections, cross-references, citations, figure and table numbers")
 
 
+BROWSER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+    "Chrome/130.0 Safari/537.36"
+)
+
+
+def fetch_status(url: str) -> int | str:
+    """The HTTP status of a page, or the name of the error if it could not be reached."""
+    request = urllib.request.Request(url, headers={"User-Agent": BROWSER_AGENT, "Accept": "*/*"})
+    for attempt in range(2):
+        try:
+            with urllib.request.urlopen(request, timeout=45) as response:
+                return response.status
+        except urllib.error.HTTPError as error:
+            return error.code
+        except Exception as error:  # timeouts, DNS, TLS
+            problem = type(error).__name__
+    return problem
+
+
+def browser_statuses(urls: list[str]) -> dict[str, int | str]:
+    """Open pages in a real browser. Some publishers and agencies refuse scripts."""
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError:
+        return {}
+    found: dict[str, int | str] = {}
+    with sync_playwright() as play:
+        browser = play.chromium.launch(channel="msedge", headless=False)
+        context = browser.new_context()
+        for url in urls:
+            page = context.new_page()
+            try:
+                response = page.goto(url, wait_until="domcontentloaded", timeout=60000)
+                found[url] = response.status if response else "no response"
+            except Exception as error:
+                found[url] = type(error).__name__
+            page.close()
+        browser.close()
+    return found
+
+
+def check_links() -> None:
+    """Request every reference the paper cites and stop if one cannot be reached.
+
+    A DOI is looked up in the DOI registry, which says whether it exists without asking the
+    publisher. Other addresses are requested directly. Those that do not open for a script are
+    opened in a browser when Playwright is installed, and listed as unconfirmed otherwise.
+    """
+    text = PAPER.read_text(encoding="utf-8")
+    cited = set(re.findall(r"@([A-Za-z0-9_\-]+)", text))
+    refs = [r for r in json.loads(REFS.read_text(encoding="utf-8")) if r["id"] in cited]
+
+    def first_look(ref: dict) -> tuple[str, str, int | str]:
+        if ref.get("DOI"):
+            address = "https://doi.org/api/handles/" + urllib.parse.quote(ref["DOI"])
+            try:
+                with urllib.request.urlopen(address, timeout=45) as response:
+                    found = json.load(response).get("responseCode") == 1
+            except Exception:
+                found = False
+            return ref["id"], "https://doi.org/" + ref["DOI"], 200 if found else "DOI not registered"
+        if not ref.get("URL"):
+            return ref["id"], "", "no link"
+        return ref["id"], ref["URL"], fetch_status(ref["URL"])
+
+    with concurrent.futures.ThreadPoolExecutor(8) as pool:
+        results = list(pool.map(first_look, refs))
+
+    # A script can be refused (401, 403, 429) or fail on a certificate that a browser accepts,
+    # so anything that did not open gets a second look in a browser. A missing DOI does not.
+    retry = [url for _, url, status in results if status != 200 and url and not str(status).startswith("DOI")]
+    second = browser_statuses(retry) if retry else {}
+    failed, unconfirmed, by_browser = [], [], 0
+    for key, url, status in results:
+        if status == 200:
+            continue
+        if url in retry and url not in second:
+            unconfirmed.append(f"@{key}: {status} from a script; open by hand: {url}")
+        elif second.get(url) == 200:
+            by_browser += 1
+        else:
+            failed.append(f"@{key}: {second.get(url, status)}  {url}")
+
+    opened = len(results) - len(failed) - len(unconfirmed)
+    print(f"Links: {opened} of {len(results)} cited references opened"
+          + (f" ({by_browser} of them only in a browser)" if by_browser else ""))
+    if unconfirmed:
+        print("Not confirmed (install Playwright to test these):\n  - " + "\n  - ".join(unconfirmed))
+    if failed:
+        sys.exit("Reference links failed:\n  - " + "\n  - ".join(failed))
+
+
 def paper_stats() -> dict[str, str]:
     text = PAPER.read_text(encoding="utf-8")
     body = text.split("# References", 1)[0]
@@ -282,6 +380,9 @@ def main() -> None:
     target = sys.argv[1] if len(sys.argv) > 1 else "all"
     BUILD.mkdir(exist_ok=True)
     check_paper()
+    if target == "links":
+        check_links()
+        return
     pdf = None
     if target in ("all", "pdf"):
         pdf = build_pdf()

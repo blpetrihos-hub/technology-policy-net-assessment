@@ -495,6 +495,26 @@
   "URL": "https://www.mfa.gov.cn/eng/zy/gb/202506/t20250611_11645736.html"
  },
  {
+  "id": "chips-act-2022",
+  "type": "legislation",
+  "title": "CHIPS Act of 2022, Division A of Public Law 117-167, Section 102(c)",
+  "author": [
+   {
+    "literal": "U.S. Congress"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022,
+     8,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.congress.gov/117/plaws/publ167/PLAW-117publ167.htm"
+ },
+ {
   "id": "crs-agoa-2026",
   "type": "report",
   "title": "African Growth and Opportunity Act (AGOA)",
@@ -862,6 +882,46 @@
    ]
   },
   "URL": "https://www.dfc.gov/media/press-releases/dfc-ceo-ben-black-signs-loan-agreement-lobito-atlantic-railway-securing"
+ },
+ {
+  "id": "dfc-serraverde-2026",
+  "type": "report",
+  "title": "Board Notational Vote Notification: SVRE Holdings Ltd., Public Information Summary",
+  "author": [
+   {
+    "literal": "U.S. International Development Finance Corporation"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     2,
+     3
+    ]
+   ]
+  },
+  "URL": "https://www.dfc.gov/sites/default/files/media/documents/Board%20Notational%20Vote%20Notification_508.pdf",
+  "title-short": "Board Notational Vote Notification"
+ },
+ {
+  "id": "dfc-wiocc-2026",
+  "type": "webpage",
+  "title": "U.S.-Aligned Telecom Infrastructure as the Backbone of Africa’s Growing Digital Economy",
+  "author": [
+   {
+    "literal": "U.S. International Development Finance Corporation"
+   }
+  ],
+  "genre": "Investment story",
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://www.dfc.gov/investment-story/us-aligned-telecom-infrastructure-backbone-africas-growing-digital-economy"
  },
  {
   "type": "article-journal",
@@ -1808,6 +1868,26 @@
   "URL": "https://english.www.gov.cn/policies/policywatch/202605/01/content_WS69f45e35c6d00ca5f9a0ac01.html"
  },
  {
+  "id": "mofcom-rareearth-2026",
+  "type": "webpage",
+  "title": "Announcement No. 58 of 2026 of the Ministry of Commerce and the General Administration of Customs, Continuing the Suspension of Announcements No. 55, 56, 57, 58, 61 and 62 of 2025 [in Chinese]",
+  "author": [
+   {
+    "literal": "Ministry of Commerce of the People’s Republic of China"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.mofcom.gov.cn/zcfb/blgg/art/2026/art_a017d3bd48514ae8996d0ba05bf24bbb.html"
+ },
+ {
   "type": "article-journal",
   "title": "The ‘new geopolitics’ of mineral supply chains: A window of opportunity for African countries",
   "author": [
@@ -2062,6 +2142,27 @@
   "URL": "https://www.state.gov/releases/bureau-of-african-affairs/2026/03/america-first-in-africa"
  },
  {
+  "id": "state-asu-2024",
+  "type": "webpage",
+  "title": "Department of State and Arizona State University Announce New ITSI Initiative",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     20
+    ]
+   ]
+  },
+  "URL": "https://2021-2025.state.gov/department-of-state-and-arizona-state-university-announce-new-itsi-initiative/"
+ },
+ {
   "id": "state-costarica-2023",
   "type": "webpage",
   "title": "New Partnership with Costa Rica to Explore Semiconductor Supply Chain Opportunities",
@@ -2081,6 +2182,47 @@
    ]
   },
   "URL": "https://2021-2025.state.gov/new-partnership-with-costa-rica-to-explore-semiconductor-supply-chain-opportunities/"
+ },
+ {
+  "id": "state-dfc-briefing-2026",
+  "type": "webpage",
+  "title": "Digital Press Briefing with Jim Kelly, DFC Vice President for Global Business Development, on DFC’s Role at the Africa Tech Festival",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Briefing transcript",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     9
+    ]
+   ]
+  },
+  "URL": "https://www.state.gov/digital-press-briefing-with-jim-kelly-dfc-vice-president-for-global-business-development-on-dfcs-role-at-the-africa-tech-festival"
+ },
+ {
+  "id": "state-itsi-balances-2026",
+  "type": "report",
+  "title": "The Status of Balances of Projects and Activities Funded by the CHIPS for America, International Technology Security and Innovation (ITSI) Fund: 3rd Quarter FY 2026",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     10
+    ]
+   ]
+  },
+  "URL": "https://www.state.gov/the-status-of-balances-of-projects-and-activities-funded-by-the-chips-for-america-international-technology-security-and-innovation-itsi-fund",
+  "title-short": "The Status of Balances of Projects and Activities Funded by the CHIPS for America, International Technology Security and Innovation (ITSI) Fund"
  },
  {
   "id": "state-mexico-2024",
@@ -2104,6 +2246,28 @@
   "URL": "https://2021-2025.state.gov/new-partnership-with-mexico-to-explore-semiconductor-supply-chain-opportunities/"
  },
  {
+  "id": "state-nofo-2026",
+  "type": "report",
+  "title": "Pax Silica Artificial Intelligence Assistance Project",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Notice of Funding Opportunity",
+  "number": "DFOP0019193",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     8,
+     14
+    ]
+   ]
+  },
+  "URL": "https://www.grants.gov/search-results-detail/363596"
+ },
+ {
   "id": "state-panama-2023",
   "type": "webpage",
   "title": "New Partnership with Panama to Explore Semiconductor Supply-Chain Opportunities",
@@ -2123,6 +2287,66 @@
    ]
   },
   "URL": "https://2021-2025.state.gov/new-partnership-with-panama-to-explore-semiconductor-supply-chain-opportunities/"
+ },
+ {
+  "id": "state-paxfund-2026",
+  "type": "webpage",
+  "title": "Department of State Launches Pax Silica Fund",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     3,
+     26
+    ]
+   ]
+  },
+  "URL": "https://www.state.gov/releases/office-of-the-spokesperson/2026/03/department-of-state-launches-pax-silica-fund"
+ },
+ {
+  "id": "state-paxsilica-2026",
+  "type": "webpage",
+  "title": "Pax Silica",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2026
+    ]
+   ]
+  },
+  "URL": "https://www.state.gov/pax-silica"
+ },
+ {
+  "id": "state-paxsummit-2026",
+  "type": "webpage",
+  "title": "Outcomes of the Second Pax Silica Summit",
+  "author": [
+   {
+    "literal": "U.S. Department of State"
+   }
+  ],
+  "genre": "Media note",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     6,
+     26
+    ]
+   ]
+  },
+  "URL": "https://www.state.gov/releases/office-of-the-spokesperson/2026/06/outcomes-of-the-second-pax-silica-summit"
  },
  {
   "id": "state-whsi-2024",
@@ -2289,6 +2513,27 @@
    ]
   },
   "URL": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/july/ambassador-greer-issues-statement-usmca-joint-review"
+ },
+ {
+  "id": "ustr-agoa-2026",
+  "type": "webpage",
+  "title": "Ambassador Greer Issues Statement on President Trump’s Intent to Terminate Rwanda and South Africa from the AGOA Trade Preference Program",
+  "author": [
+   {
+    "literal": "Office of the U.S. Trade Representative"
+   }
+  ],
+  "genre": "Press release",
+  "issued": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     2
+    ]
+   ]
+  },
+  "URL": "https://ustr.gov/about/policy-offices/press-office/press-releases/2026/november/ambassador-greer-issues-statement-president-trumps-intent-terminate-rwanda-and-south-africa-agoa"
  },
  {
   "type": "article-journal",
