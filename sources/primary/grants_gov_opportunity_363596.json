@@ -1,0 +1,286 @@
+{
+ "id": 363596,
+ "revision": 1,
+ "opportunityNumber": "DFOP0019193",
+ "opportunityTitle": "Pax Silica Artificial Intelligence Assistance Project",
+ "owningAgencyCode": "DOS-EB",
+ "listed": "L",
+ "publisherUid": "4449340775911576642",
+ "flag2006": "N",
+ "opportunityCategory": {
+  "category": "D",
+  "description": "Discretionary"
+ },
+ "synopsis": {
+  "opportunityId": 363596,
+  "version": 2,
+  "agencyCode": "DOS-EB",
+  "agencyName": "Bureau of Economic and Business Affairs",
+  "agencyPhone": "202-890-9795",
+  "agencyDetails": {
+   "code": "EB",
+   "seed": "DOS-EB",
+   "agencyName": "Bureau of Economic and Business Affairs",
+   "agencyCode": "DOS-EB",
+   "topAgencyCode": "DOS"
+  },
+  "topAgencyDetails": {
+   "code": "DOS",
+   "seed": "DOS",
+   "agencyName": "Department of State",
+   "agencyCode": "DOS",
+   "topAgencyCode": "DOS"
+  },
+  "agencyContactPhone": "202-890-9795",
+  "agencyContactName": "Bureau of Economic and Business Affairs",
+  "agencyContactDesc": "PaxFund-NOFO-DL@state.gov",
+  "synopsisDesc": "Leveraging foreign assistance from the Pax Fund, this NOFO launches the Pax Silica Artificial Intelligence (AI) Assistance Project\u2014a historic first-of-its-kind programmatic initiative to strengthen global AI supply chain security by creating a trusted supply chain credentialing and provenance platform to secure the AI supply chain in partner countries and economies. This NOFO seeks to fund the establishment of a Silicon Highway: a digital-physical corridor that accelerates logistics and compliance operations among partner countries with cryptographic cargo verification, AI-expedited risk assessment, and pre-approved expedited processing early in the supply chain. The Department maintains its rights of use to intangible property created under this project per 2 CFR 200.315.",
+  "responseDate": "Aug 20, 2026 12:00:00 AM EDT",
+  "responseDateDesc": "",
+  "fundingDescLinkUrl": "https://mygrants.servicenowservices.com/mygrants?id=mygrants_form&table=x_g_usd4_d_grant_funding_opportunity&sys_id=e4e4ef39873107d020b862060cbb350b&view=Default",
+  "fundingDescLinkDesc": "Link to Opportunity in MyGrants",
+  "postingDate": "Aug 14, 2026 12:00:00 AM EDT",
+  "costSharing": false,
+  "numberOfAwards": "3",
+  "estimatedFunding": "0",
+  "estimatedFundingFormatted": "0",
+  "awardCeiling": "50000000",
+  "awardCeilingFormatted": "50,000,000",
+  "awardFloor": "1000000",
+  "awardFloorFormatted": "1,000,000",
+  "applicantEligibilityDesc": "",
+  "sendEmail": "Y",
+  "createTimeStamp": "Aug 14, 2026 11:22:57 AM EDT",
+  "modComments": "2026-08-14 11:22:56 - Mauna Dosso (Modification Comments)\nUpdated Q&amp;A",
+  "createdDate": "Aug 14, 2026 11:09:25 AM EDT",
+  "lastUpdatedDate": "Aug 14, 2026 11:22:57 AM EDT",
+  "applicantTypes": [
+   {
+    "id": "22",
+    "description": "For profit organizations other than small businesses"
+   }
+  ],
+  "fundingInstruments": [
+   {
+    "id": "CA",
+    "description": "Cooperative Agreement"
+   }
+  ],
+  "fundingActivityCategories": [
+   {
+    "id": "BC",
+    "description": "Business and Commerce"
+   }
+  ],
+  "responseDateStr": "2026-08-20-00-00-00",
+  "postingDateStr": "2026-08-14-00-00-00",
+  "createTimeStampStr": "2026-08-14-11-22-57"
+ },
+ "agencyDetails": {
+  "code": "EB",
+  "seed": "DOS-EB",
+  "agencyName": "Bureau of Economic and Business Affairs",
+  "agencyCode": "DOS-EB",
+  "topAgencyCode": "DOS"
+ },
+ "topAgencyDetails": {
+  "code": "DOS",
+  "seed": "DOS",
+  "agencyName": "Department of State",
+  "agencyCode": "DOS",
+  "topAgencyCode": "DOS"
+ },
+ "synopsisAttachmentFolders": [
+  {
+   "id": 81089,
+   "opportunityId": 363596,
+   "folderType": "Full Announcement",
+   "folderName": "NOFO & Related Documents",
+   "zipLobSize": 383951,
+   "createdDate": "Aug 14, 2026 11:12:37 AM EDT",
+   "lastUpdatedDate": "Aug 14, 2026 11:13:52 AM EDT",
+   "synopsisAttachments": [
+    {
+     "id": 354573,
+     "opportunityId": 363596,
+     "mimeType": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
+     "fileName": "NOFO FY26 Pax Silica AI Assistance Project (2).docx",
+     "fileDescription": "Announcement",
+     "fileLobSize": 91258,
+     "createdDate": "Aug 14, 2026 11:12:52 AM EDT",
+     "synopsisAttFolderId": 81089
+    },
+    {
+     "id": 354574,
+     "opportunityId": 363596,
+     "mimeType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+     "fileName": "Budget Template (2).xlsx",
+     "fileDescription": "Budget Template",
+     "fileLobSize": 133016,
+     "createdDate": "Aug 14, 2026 11:13:07 AM EDT",
+     "synopsisAttFolderId": 81089
+    },
+    {
+     "id": 354575,
+     "opportunityId": 363596,
+     "mimeType": "application/pdf",
+     "fileName": "EEB NOFO DFOP0019193 Q&amp;A.pdf",
+     "fileDescription": "NOFO Q&amp;A 8142026",
+     "fileLobSize": 249004,
+     "createdDate": "Aug 14, 2026 11:13:52 AM EDT",
+     "synopsisAttFolderId": 81089
+    }
+   ]
+  }
+ ],
+ "synopsisDocumentURLs": [],
+ "synAttChangeComments": [],
+ "cfdas": [
+  {
+   "id": 435050,
+   "opportunityId": 363596,
+   "cfdaNumber": "19.322",
+   "programTitle": "Economic Statecraft"
+  }
+ ],
+ "opportunityHistoryDetails": [
+  {
+   "oppHistId": {
+    "opportunityId": 363596,
+    "revision": 0
+   },
+   "opportunityId": 363596,
+   "revision": 0,
+   "opportunityNumber": "DFOP0019193",
+   "opportunityTitle": "Pax Silica Artificial Intelligence Assistance Project",
+   "owningAgencyCode": "DOS-EB",
+   "publisherUid": "4449340775911576642",
+   "listed": "L",
+   "opportunityCategory": {
+    "category": "D",
+    "description": "Discretionary"
+   },
+   "synopsis": {
+    "id": {
+     "opportunityId": 363596,
+     "revision": 0
+    },
+    "opportunityId": 363596,
+    "revision": 0,
+    "version": 1,
+    "agencyCode": "DOS-EB",
+    "agencyDetails": {
+     "code": "EB",
+     "seed": "DOS-EB",
+     "agencyName": "Bureau of Economic and Business Affairs",
+     "agencyCode": "DOS-EB",
+     "topAgencyCode": "DOS"
+    },
+    "agencyContactPhone": "202-890-9795",
+    "agencyContactName": "Bureau of Economic and Business Affairs",
+    "agencyContactDesc": "PaxFund-NOFO-DL@state.gov",
+    "synopsisDesc": "Leveraging foreign assistance from the Pax Fund, this NOFO launches the Pax Silica Artificial Intelligence (AI) Assistance Project\u2014a historic first-of-its-kind programmatic initiative to strengthen global AI supply chain security by creating a trusted supply chain credentialing and provenance platform to secure the AI supply chain in partner countries and economies. This NOFO seeks to fund the establishment of a Silicon Highway: a digital-physical corridor that accelerates logistics and compliance operations among partner countries with cryptographic cargo verification, AI-expedited risk assessment, and pre-approved expedited processing early in the supply chain. The Department maintains its rights of use to intangible property created under this project per 2 CFR 200.315.",
+    "responseDate": "Aug 20, 2026 12:00:00 AM EDT",
+    "responseDateDesc": "",
+    "fundingDescLinkUrl": "https://mygrants.servicenowservices.com/mygrants?id=mygrants_form&table=x_g_usd4_d_grant_funding_opportunity&sys_id=e4e4ef39873107d020b862060cbb350b&view=Default",
+    "fundingDescLinkDesc": "Link to Opportunity in MyGrants",
+    "postingDate": "Aug 14, 2026 12:00:00 AM EDT",
+    "costSharing": false,
+    "numberOfAwards": "3",
+    "estimatedFunding": "0",
+    "estimatedFundingFormatted": "0",
+    "awardCeiling": "50000000",
+    "awardCeilingFormatted": "50,000,000",
+    "awardFloor": "1000000",
+    "awardFloorFormatted": "1,000,000",
+    "applicantEligibilityDesc": "",
+    "createTimeStamp": "Aug 14, 2026 11:13:52 AM EDT",
+    "actionType": "U",
+    "actionDate": "Aug 14, 2026 11:22:57 AM EDT",
+    "createdDate": "Aug 14, 2026 11:09:25 AM EDT",
+    "lastUpdatedDate": "Aug 14, 2026 11:09:25 AM EDT",
+    "applicantTypes": [
+     {
+      "id": "22",
+      "description": "For profit organizations other than small businesses"
+     }
+    ],
+    "fundingInstruments": [
+     {
+      "id": "CA",
+      "description": "Cooperative Agreement"
+     }
+    ],
+    "fundingActivityCategories": [
+     {
+      "id": "BC",
+      "description": "Business and Commerce"
+     }
+    ],
+    "responseDateStr": "2026-08-20-00-00-00",
+    "postingDateStr": "2026-08-14-00-00-00",
+    "createTimeStampStr": "2026-08-14-11-13-52"
+   },
+   "cfdas": [
+    {
+     "id": 435050,
+     "opportunityId": 363596,
+     "revision": 0,
+     "cfdaNumber": "19.322",
+     "programTitle": "Economic Statecraft"
+    }
+   ],
+   "synopsisModifiedFields": [],
+   "forecastModifiedFields": []
+  }
+ ],
+ "opportunityPkgs": [],
+ "closedOpportunityPkgs": [
+  {
+   "id": 293957,
+   "topportunityId": 363596,
+   "familyId": 15,
+   "dialect": "XFDL2.2",
+   "opportunityNumber": "DFOP0019193",
+   "opportunityTitle": "Pax Silica Artificial Intelligence Assistance Project",
+   "cfdaNumber": "19.322",
+   "openingDate": "Aug 07, 2026 12:00:00 AM EDT",
+   "closingDate": "Aug 20, 2026 12:00:00 AM EDT",
+   "owningAgencyCode": "DOS-EB",
+   "programTitle": "Economic Statecraft",
+   "contactInfo": "Please contact PaxFund-NOFO-DL@state.gov",
+   "gracePeriod": 0,
+   "competitionId": "DFOP0019193",
+   "competitionTitle": "Pax Silica Artificial Intelligence Assistance Project",
+   "electronicRequired": "Y",
+   "expectedApplicationCount": 10,
+   "openToApplicantType": 1,
+   "listed": "L",
+   "isMultiProject": "N",
+   "extension": "docx",
+   "mimetype": "application/msword",
+   "lastUpdate": "Aug 14, 2026 11:19:48 AM EDT",
+   "workspaceCompatibleFlag": "Y",
+   "packageId": "PKG00293957",
+   "openingDateStr": "2026-08-07-00-00-00",
+   "closingDateStr": "2026-08-20-00-00-00"
+  }
+ ],
+ "originalDueDate": "Aug 20, 2026 12:00:00 AM EDT",
+ "originalDueDateDesc": "",
+ "synopsisModifiedFields": [
+  "revision",
+  "version"
+ ],
+ "forecastModifiedFields": [],
+ "errorMessages": [],
+ "synPostDateInPast": true,
+ "docType": "synopsis",
+ "forecastHistCount": 0,
+ "synopsisHistCount": 0,
+ "assistCompatible": false,
+ "assistURL": "",
+ "relatedOpps": [],
+ "draftMode": "N",
+ "ost": "CLOSED"
+}

@@ -20,8 +20,10 @@ The paper is written once, in `paper/paper.md`. The PDF and the website are both
 | `figures/` | The four charts and the script that draws them from official data |
 | `site/` | The website's template, styles and script, and the picture shown when the link is shared |
 | `sources/` | The bibliography builder, the source log and the notes behind it |
+| `sources/primary/` | Copies of the US government documents behind the paper's figures on the ITSI Fund and Pax Silica |
 | `docs/` | The built website, served by GitHub Pages |
 | `build.py` | Builds the PDF and the website |
+| `checks/` | Scripts for the prose, accessibility, PDF and live-site checks described in the revision notes |
 
 ## Sources
 
