@@ -6,7 +6,7 @@ A net assessment of US and Chinese technology policy from 2000 to 2026, with a f
 - **PDF:** [GIAS_Technology_Policy_Net_Assessment.pdf](GIAS_Technology_Policy_Net_Assessment.pdf)
 - **Sources and how each was checked:** <https://blpetrihos-hub.github.io/technology-policy-net-assessment/sources.html>
 
-> This is an independent discussion draft. It has not been reviewed, published or endorsed by the Gates Global Policy Center or William & Mary.
+> This is an independent white paper. It has not been reviewed, published or endorsed by the Gates Global Policy Center or William & Mary.
 
 ## How it is put together
 
@@ -25,7 +25,7 @@ The paper is written once, in `paper/paper.md`. The PDF and the website are both
 
 ## Sources
 
-Every reference was confirmed with the DOI registry or on the source's own page; none is cited from memory. Sources are sorted into three tiers: peer-reviewed research, official data and legal texts, and research institutes and news. The [source log](sources/source_log.md) lists each source, its tier, how far it was checked and where the paper relies on it. It also lists what could not be confirmed. The build stops if a section reference, a citation or a figure or table number in the paper does not match, and the source log ends with a note on what each of the six review passes changed. `build.py links` opens every cited link and reports any that fail. The paper and the site carry no publication date, and the build stops if one comes back. The one date that stays is the cutoff for the paper's information, which the paper states twice.
+Every reference was confirmed with the DOI registry or on the source's own page; none is cited from memory. Sources are sorted into three tiers: peer-reviewed research, official data and legal texts, and research institutes and news. The [source log](sources/source_log.md) lists each source, its tier, how far it was checked and where the paper relies on it. It also lists what could not be confirmed. The build stops if a section reference, a citation or a figure or table number in the paper does not match, and the source log ends with a note on what each of the seven review passes changed. `build.py links` opens every cited link and reports any that fail. The paper and the site carry no publication date, and the build stops if one comes back. The one date that stays is the cutoff for the paper's information, which the paper states twice.
 
 ## Building it
 

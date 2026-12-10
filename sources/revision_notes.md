@@ -1,4 +1,4 @@
-The draft went through six review passes after it was first published. Each note says what changed.
+The paper went through seven review passes after it was first published. Each note says what changed.
 
 **Pass 1: evidence.** Every number, date and quotation was compared again with the document it is cited to, and every description of a journal article with its abstract.
 
@@ -58,3 +58,13 @@ The draft went through six review passes after it was first published. Each note
 - *Tables.* Each table's scrolling region is now announced by its caption, or on the sources page by the heading above it, where it used to be "Table 1".
 - *Link preview.* The site now has a picture and summary for apps that show a preview when the link is pasted into a message. The sources page gave the paper's address as its own, which is corrected.
 - *Widths.* Both pages were checked at 1440, 1024, 820, 390 and 320 pixels. Nothing runs off the side.
+
+**Pass 7: the label, the website on a phone, and small corrections.** The paper was relabeled, the website was used the way a reader on a phone meets it, and the text was read once more against its own tables.
+
+- *White paper.* The paper is labeled a white paper where it was labeled a discussion draft: on the title page and in the page footer of the PDF, at the top of both web pages and in the picture shown when the link is shared. The statement that it is independent, and has not been reviewed, published or endorsed by the Gates Global Policy Center or William & Mary, stays, with that one word changed. The title is unchanged.
+- *A new mark.* The mark beside the site's name was a square with a second square drawn as its shadow, and the browser tab showed an unrelated letter. Both now show one mark: a navy field with one corner held in ochre. It follows the reader's light or dark theme, and it also leads the link preview.
+- *Charts keep their place.* A chart loads only when the reader nears it, and until it loaded it took up no room. The four charts added 1,250 pixels to the height of the page on a desktop screen as they arrived, and 646 on a phone, and the text below each one moved down by that much. Some browsers correct for this and some do not. Each chart now states its width and height, so the page holds its place and a link into a later section lands on that section.
+- *Notes open in place on a touch screen.* A tap on a note number went to the list of notes at the end of the page, and the reader had to tap the arrow there to come back. A tap now opens the note where the reader is, with a link to the note in the list and a Close button. A tap elsewhere closes it. Focus moves to the open note, and back to the number when the note closes, so that a screen reader can follow. With a mouse or a keyboard nothing has changed: the note shows on hover or on focus, and a click or the Enter key goes to the list.
+- *Corrected.* Table 2 said the chip tax credit is open to projects that begin construction before December 31, 2026. The statute closes the credit to construction that begins after that date, so December 31 is the last day, as Table 6 already said. The net assessment said that the ITSI partnerships "gave way to" Pax Silica. Section 4 says only that the Fund's money is being redirected, and that nothing public says whether the partnerships with Mexico and Kenya continue. The sentence now says what section 4 says.
+- *Plainer prose.* Three sentences of 45 to 50 words were each split in two.
+- *Checked again.* Two of the dates in Table 6 were compared again with the pages they are cited to, and agree: the end of AGOA eligibility for South Africa and Rwanda, and the end of China's suspension of its ban on gallium, germanium and antimony exports. So does the account of the USMCA review in section 6. The checks from pass 6 were run again on both web pages, in both themes and at five widths, with the same results.

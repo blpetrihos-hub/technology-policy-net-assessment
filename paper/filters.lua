@@ -5,8 +5,8 @@
 --            sets each table as a float so that it is never split across pages;
 --            attaches each chart's text alternative; fills in the document subject.
 --   Website: swaps PNG charts for their SVG versions (the text alternative written
---            in the paper becomes the image's alt text) and wraps tables so they
---            can scroll sideways on a phone.
+--            in the paper becomes the image's alt text), gives each chart its width
+--            and height, and wraps tables so they can scroll sideways on a phone.
 
 local is_latex = FORMAT:match("latex") ~= nil
 local is_html = FORMAT:match("html") ~= nil
@@ -136,10 +136,33 @@ function Note(note)
   return note:walk({ Inlines = fix_quote_punctuation })
 end
 
+-- Website: the size of a chart in pixels, read from the head of its SVG file (drawn in points).
+local function svg_size(path)
+  local file = io.open(path, "r")
+  if not file then
+    return nil
+  end
+  local head = file:read(2000) or ""
+  file:close()
+  local w, h = head:match('<svg[^>]-viewBox="[%d%.]+ [%d%.]+ ([%d%.]+) ([%d%.]+)"')
+  if not (w and h) then
+    return nil
+  end
+  return math.floor(tonumber(w) * 4 / 3 + 0.5), math.floor(tonumber(h) * 4 / 3 + 0.5)
+end
+
 function Image(img)
   if is_html then
     img.src = img.src:gsub("%.png$", ".svg")
     img.attributes["loading"] = "lazy"
+    -- A chart loads only when the reader nears it. Its width and height tell the browser how
+    -- much room to keep, so the text below does not jump when the chart arrives. The style
+    -- sheet still fits the chart to the column.
+    local w, h = svg_size(img.src)
+    if w then
+      img.attributes["width"] = tostring(w)
+      img.attributes["height"] = tostring(h)
+    end
     return img
   end
   if is_latex then

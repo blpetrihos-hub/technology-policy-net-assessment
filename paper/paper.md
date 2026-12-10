@@ -2,8 +2,8 @@
 title: "Technology Policy as Statecraft"
 subtitle: "A Net Assessment of the United States and China, 2000–2026, with a Focus on Foreign Direct Investment, the CHIPS and Science Act, Africa and Latin America"
 preparedfor: "Prepared for Eric Brown, Robert M. Gates Initiative in American Statecraft"
-status: "Discussion draft"
-disclaimer: "This is an independent discussion draft. It has not been reviewed, published or endorsed by the Gates Global Policy Center or William & Mary."
+status: "White paper"
+disclaimer: "This is an independent white paper. It has not been reviewed, published or endorsed by the Gates Global Policy Center or William & Mary."
 lang: en-US
 ---
 
@@ -131,7 +131,7 @@ Table: Table 1. Five periods of US technology policy, 2000–2026. Source: autho
 
 **Transaction, 2025–2026.** The second Trump administration has kept the goals and changed the method. Four features stand out.
 
-[Controls have become negotiable.]{.lead} In December 2025 the President announced that Nvidia could sell its H200 chip to China in exchange for a payment of 25 percent. The payment was later implemented as a tariff under Section 232, the national security trade law, and the same approach was offered to other chipmakers.[@crs-h200-2026] The AI Diffusion Rule was never enforced. A November 2026 rule rescinded it, and in its place imposed controls on remote access to advanced chips and a license requirement for advanced chips going to Indonesia, Malaysia, Singapore, Thailand and Brazil, where it judged the risk of diversion to be higher than normal.[@bis-remote-2026] A rule extending export restrictions to affiliates of listed entities was issued in September 2025, suspended, and remains suspended through January 10, 2027.[@bis-affiliates-2026]
+[Controls have become negotiable.]{.lead} In December 2025 the President announced that Nvidia could sell its H200 chip to China in exchange for a payment of 25 percent. The payment was later implemented as a tariff under Section 232, the national security trade law, and the same approach was offered to other chipmakers.[@crs-h200-2026] The AI Diffusion Rule was never enforced. A November 2026 rule rescinded it. In its place the rule imposed controls on remote access to advanced chips and a license requirement for advanced chips going to Indonesia, Malaysia, Singapore, Thailand and Brazil, where it judged the risk of diversion to be higher than normal.[@bis-remote-2026] A rule extending export restrictions to affiliates of listed entities was issued in September 2025, suspended, and remains suspended through January 10, 2027.[@bis-affiliates-2026]
 
 [Screening has widened by statute.]{.lead} Congress enacted the Comprehensive Outbound Investment National Security Act in December 2025 and added high-performance computing and hypersonic systems to the covered sectors. Treasury proposed implementing rules in October 2026 that would also cover biotechnology.[@treasury-coins-2026]
 
@@ -163,7 +163,7 @@ Table 2 summarizes the record, and three observations follow.
 | Leading-edge goal | Commerce estimates the US share of leading-edge logic manufacturing rises from 0 percent in 2022 to 20 percent by 2030; project milestones run to 2033 | GAO-26-107882 |
 | Research programs | Awards worth \$7.8 billion of the \$11 billion appropriated were canceled; GAO finds no plan to meet the statutory requirements | GAO-26-109121 |
 | Equity | Intel's award converted to a 9.9 percent government stake in August 2025; equity is now a factor in new awards | CRS R49031; GAO-26-109121 |
-| Tax credit | Raised from 25 to 35 percent in 2025; available only to projects that begin construction before December 31, 2026 | CRS R49031 |
+| Tax credit | Raised from 25 to 35 percent in 2025; available only to projects that begin construction by December 31, 2026 | CRS R49031 |
 | Appropriations | Fiscal year 2026 is the last year of incentive funding | CRS R49031 |
 
 Table: Table 2. CHIPS Act implementation as of mid-2026.
@@ -174,7 +174,7 @@ Table: Table 2. CHIPS Act implementation as of mid-2026.
 
 [The research leg has been cut away.]{.lead} GAO reported in August 2026 that Commerce had canceled most of its research and development efforts because they did not align with executive priorities, and recommended that Commerce plan how to meet the statute's requirements.[@gao-2026] The positive evidence on industrial policy concerns programs that build capabilities over time.[@juhasz2024] A program that funds plants and not the research base that keeps them current is a narrower bet.
 
-An early independent evaluation from the Peterson Institute, a think tank, reaches a mixed verdict. It finds that more domestic production may reduce US reliance on imported chips without ending it, judges that further subsidies will probably be needed to reach the 20 percent goal, and puts the subsidy cost at about \$185,000 per job per year, roughly twice the average salary in the industry.[@piie-2025]
+An early independent evaluation from the Peterson Institute, a think tank, reaches a mixed verdict. It finds that more domestic production may reduce US reliance on imported chips without ending it, and judges that further subsidies will probably be needed to reach the 20 percent goal. It puts the subsidy cost at about \$185,000 per job per year, roughly twice the average salary in the industry.[@piie-2025]
 
 With the last incentive appropriation in fiscal year 2026 and the tax credit closing to new projects at the end of the year, Congress faces a decision on whether the Act is a one-time correction or the first installment of a standing policy.[@crs-fabs-2026]
 
@@ -257,7 +257,7 @@ Third, the method shifted toward pressure. The 2025 National Security Strategy a
 
 ![Figure 4. China's share of world refining or processing for selected minerals. Source: International Energy Agency, *Global Critical Minerals Outlook 2026*.](figures/fig4_mineral_refining.png){#fig-minerals width=100% alt="Bar chart of China's share of the world total. Copper refining capacity: just under 50 percent. Lithium refining: 70 percent. Cobalt refining: 75 percent. Magnet rare earth separation: 85 percent. Battery-grade graphite: over 90 percent."}
 
-[Net judgment.]{.lead} The United States has more assets and more to lose in this region than China does. Its position is strongest in Mexico and Central America and weakest in South America, where Brazil is at once the recipient of a large DFC loan, subject to a US license requirement, and the site of the Chinese-owned data center that dominated the region's project announcements in 2025.
+[Net judgment.]{.lead} The United States has more assets and more to lose in this region than China does. Its position is strongest in Mexico and Central America and weakest in South America. Brazil is at once the recipient of a large DFC loan, subject to a US license requirement, and the site of the Chinese-owned data center that dominated the region's project announcements in 2025.
 
 ## Africa
 
@@ -303,7 +303,7 @@ Four asymmetries explain most of the table.
 
 **Denial and supply.** The United States is best at preventing: stopping a sale, blocking an acquisition, listing a firm. China is best at supplying: a network, a port, a loan, a market. Countries outside the rivalry experience the first as a constraint and the second as an offer, whatever the merits of each.
 
-**Speed and duration.** US instruments act quickly. A rule can take effect on the day it is published. Their weakness is duration. In the period this paper covers, the AI Diffusion Rule was issued and rescinded, the CHIPS research program was funded and cut, AGOA lapsed and was patched twice, USAID closed, and the ITSI partnerships gave way to Pax Silica before any had a production project on the public record. China's instruments are slower to start and run for decades. Ding's argument that technological leadership goes to the country that sustains broad diffusion suggests which of these matters more over twenty-five years.[@ding2024]
+**Speed and duration.** US instruments act quickly. A rule can take effect on the day it is published. Their weakness is duration. In the period this paper covers, the AI Diffusion Rule was issued and rescinded, the CHIPS research program was funded and cut, AGOA lapsed and was patched twice, USAID closed, and the ITSI Fund's money began moving to Pax Silica before any partnership had a production project on the public record. China's instruments are slower to start and run for decades. Ding's argument that technological leadership goes to the country that sustains broad diffusion suggests which of these matters more over twenty-five years.[@ding2024]
 
 **The front line and what lies behind it.** US policy has concentrated on the front line of the competition, the most advanced chips. China has built depth behind the line, in refining, in mid-range manufacturing and in the infrastructure of developing countries. The United States is strong at the point of contact, and its depth in those other areas is thin.
 

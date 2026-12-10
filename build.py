@@ -50,7 +50,7 @@ SHORT_TITLE = "A Net Assessment of the United States and China, 2000–2026"
 DESCRIPTION = (
     "A net assessment of US and Chinese technology policy since 2000, covering the CHIPS and "
     "Science Act, its international fund, foreign direct investment, and the balance in Africa "
-    "and Latin America. Discussion draft."
+    "and Latin America. White paper."
 )
 
 MIKTEX = Path(os.environ.get("LOCALAPPDATA", "")) / "Programs" / "MiKTeX" / "miktex" / "bin" / "x64"
