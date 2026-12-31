@@ -37,14 +37,15 @@ function Meta(meta)
     "\\vspace{0.9em}",
     "{\\papersubtitle " .. get("subtitle") .. "\\par}",
     "\\vspace{2.0em}",
+    "{\\preparedfor " .. get("authoredby") .. "\\par}",
+    "\\vspace{0.35em}",
     "{\\preparedfor " .. get("preparedfor") .. "\\par}",
-    "\\vspace{0.5em}",
-    "{\\disclaimer " .. get("disclaimer") .. "\\par}",
     "\\end{titleblock}",
   }, "\n")
   meta["include-before"] = pandoc.MetaBlocks({ latex(block) })
   meta["title-meta"] = meta["title"]
   meta["subject"] = meta["subtitle"] -- shown in the PDF's document properties
+  meta["author-meta"] = meta["authorname"] -- the author, in the same place
   meta["title"] = nil
   meta["subtitle"] = nil
   meta["date"] = nil

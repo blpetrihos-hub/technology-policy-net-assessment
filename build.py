@@ -387,7 +387,7 @@ def add_notes_heading(html: str) -> str:
 
 
 def sources_meta() -> list[str]:
-    """Title-block fields for the sources page; status and disclaimer come from the paper."""
+    """Title-block fields for the sources page; the status and the author's name come from the paper."""
     front = PAPER.read_text(encoding="utf-8").split("---", 2)[1]
     out = [
         "-V", "title=Sources and checks",
@@ -395,7 +395,7 @@ def sources_meta() -> list[str]:
         "-V", "subtitle=Every source behind Technology Policy as Statecraft: what kind of source it is, how far it was checked, and where the paper relies on it.",
         "-V", "shorttitle=Technology Policy as Statecraft",
     ]
-    for key in ("status", "disclaimer"):
+    for key in ("status", "authorname"):
         match = re.search(rf'(?m)^{key}:\s*"(.*)"\s*$', front)
         if match:
             out += ["-V", f"{key}={match.group(1)}"]

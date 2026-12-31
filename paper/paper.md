@@ -1,9 +1,10 @@
 ---
 title: "Technology Policy as Statecraft"
 subtitle: "A Net Assessment of the United States and China, 2000–2026, with a Focus on Foreign Direct Investment, the CHIPS and Science Act, Africa and Latin America"
-preparedfor: "Prepared for Eric Brown, Robert M. Gates Initiative in American Statecraft"
+authoredby: "Authored by Ben Petrihos, Founding Fellow and White Cell Lead, Statecraft Simulations Group"
+authorname: "Ben Petrihos"
+preparedfor: "Prepared for Eric Brown, Senior Director of Research, Robert M. Gates Global Policy Center"
 status: "White paper"
-disclaimer: "This is an independent white paper. It has not been reviewed, published or endorsed by the Gates Global Policy Center or William & Mary."
 lang: en-US
 ---
 

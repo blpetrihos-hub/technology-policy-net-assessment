@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>$title$: $shorttitle$</title>
 <meta name="description" content="$description$">
+$if(authorname)$
+<meta name="author" content="$authorname$">
+$endif$
 <meta name="color-scheme" content="light dark">
 <!-- Reachable by link, kept out of search results. Remove this line to allow indexing. -->
 <meta name="robots" content="noindex">
@@ -62,6 +65,9 @@
     <p class="eyebrow">$status$</p>
     <h1 class="title">$title$</h1>
     <p class="subtitle">$subtitle$</p>
+$if(authoredby)$
+    <p class="authoredby">$authoredby$</p>
+$endif$
 $if(preparedfor)$
     <p class="preparedfor">$preparedfor$</p>
 $endif$
@@ -80,7 +86,6 @@ $if(is_paper)$
       <div><dt>Peer-reviewed</dt><dd>$peer_count$</dd></div>
     </dl>
 $endif$
-    <p class="disclaimer">$disclaimer$</p>
   </div>
 </div>
 
@@ -101,7 +106,6 @@ $body$
 
 <footer class="footer">
   <div class="footer-inner">
-    <p>$disclaimer$</p>
     <p>The paper, its bibliography, the source log and the code that draws the charts are in the <a href="$repo_url$">project repository</a>. This page and the PDF are built from one text file, so they say the same thing.</p>
     <p>This site sets no cookies and loads nothing from other servers.</p>
   </div>

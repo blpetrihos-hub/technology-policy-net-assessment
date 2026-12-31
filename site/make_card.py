@@ -2,7 +2,7 @@
 
     python site/make_card.py
 
-Reads the title, subtitle and status from paper/paper.md and writes site/card.png
+Reads the title, subtitle, status, author and recipient from paper/paper.md and writes site/card.png
 (1200 x 630). Uses the installed Edge through Playwright; nothing is downloaded.
 build.py copies the picture into the site.
 """
@@ -38,12 +38,12 @@ body {{ width: 1200px; height: 630px; background: #fbfaf7; color: #1c2430; posit
 h1 {{ font-family: "Palatino Linotype", Georgia, serif; font-size: 82px; line-height: 1.06; letter-spacing: -.015em;
   color: #1f3a5f; margin: 34px 0 30px; }}
 .sub {{ font-family: "Palatino Linotype", Georgia, serif; font-size: 31px; line-height: 1.36; max-width: 33em; margin: 0; }}
-.foot {{ margin-top: auto; padding-top: 22px; border-top: 2px solid #e2dfd6; font-size: 23px; color: #5b6573; }}
+.foot {{ margin-top: auto; padding-top: 18px; border-top: 2px solid #e2dfd6; font-size: 21px; line-height: 1.5; color: #5b6573; white-space: nowrap; }}
 </style></head><body><div class="edge"></div><div class="in">
 <div class="status">{MARK}{field("status")}</div>
 <h1>{field("title")}</h1>
 <p class="sub">{field("subtitle")}</p>
-<div class="foot">{field("preparedfor")}</div>
+<div class="foot">{field("authoredby")}<br>{field("preparedfor")}</div>
 </div></body></html>"""
 
 with sync_playwright() as play:
